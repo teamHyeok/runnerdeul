@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:대관령 시리즈 겨울편
+BEGIN:VEVENT
+UID:daegwallyeong-winter-close-20270108@running.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:접수 마감: 대관령 시리즈 겨울편
+DESCRIPTION:https://daegwallyeongrun.com/ko\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daegwallyeong-winter-day-20270130@running.gadeul
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:대관령 시리즈 겨울편
+DESCRIPTION:https://daegwallyeongrun.com/ko\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
