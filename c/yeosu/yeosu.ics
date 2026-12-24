@@ -9,8 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:여수해양마라톤
-DESCRIPTION:http://ysmarathon.co.kr/info/summary\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:http://ysmarathon.co.kr/\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

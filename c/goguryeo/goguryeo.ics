@@ -9,8 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:고구려마라톤
-DESCRIPTION:https://runable.me\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+DESCRIPTION:https://runable.me/competition\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

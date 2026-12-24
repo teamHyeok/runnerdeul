@@ -9,8 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:접수 시작: 태화강국제마라톤
-DESCRIPTION:http://marathon.iusm.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -19,8 +19,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270204
 DTEND;VALUE=DATE:20270205
 SUMMARY:접수 마감: 태화강국제마라톤
-DESCRIPTION:http://marathon.iusm.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -29,8 +29,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:태화강국제마라톤
-DESCRIPTION:http://marathon.iusm.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

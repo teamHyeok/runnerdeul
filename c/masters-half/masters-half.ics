@@ -4,10 +4,10 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:마스터즈 하프 마라톤
 BEGIN:VEVENT
-UID:masters-half-close-20270523@running.gadeul
+UID:masters-half-close-20270516@running.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270523
-DTEND;VALUE=DATE:20270524
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
 SUMMARY:접수 마감: 마스터즈 하프 마라톤
 DESCRIPTION:http://mastershalf.kr/\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.

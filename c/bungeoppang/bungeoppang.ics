@@ -9,8 +9,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:접수 마감: 대구 붕어빵트레일
-DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=41744\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=339\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -19,8 +19,8 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:대구 붕어빵트레일
-DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=41744\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=339\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

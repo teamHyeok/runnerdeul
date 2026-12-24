@@ -14,10 +14,10 @@ DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:buan-close-20270131@running.gadeul
+UID:buan-close-20270228@running.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270131
-DTEND;VALUE=DATE:20270201
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 부안해변마라톤
 DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
  있어요. 공식 안내를 확인하세요.

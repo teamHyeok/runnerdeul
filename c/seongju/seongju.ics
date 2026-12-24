@@ -14,10 +14,10 @@ DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:seongju-close-20261231@running.gadeul
+UID:seongju-close-20261230@running.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
 SUMMARY:접수 마감: 성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
  내를 확인하세요.

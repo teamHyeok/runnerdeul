@@ -4,12 +4,12 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:인천송도 이봉주마라톤
 BEGIN:VEVENT
-UID:songdo-bongju-close-20270319@running.gadeul
+UID:songdo-bongju-close-20270305@running.gadeul
 DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20270319
-DTEND;VALUE=DATE:20270320
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
 SUMMARY:접수 마감: 인천송도 이봉주마라톤
-DESCRIPTION:http://runsongdo.co.kr\n날짜는 바뀔 수 있어요. 공
+DESCRIPTION:https://runsongdo.co.kr/\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -19,7 +19,7 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:인천송도 이봉주마라톤
-DESCRIPTION:http://runsongdo.co.kr\n날짜는 바뀔 수 있어요. 공
+DESCRIPTION:https://runsongdo.co.kr/\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
