@@ -24,6 +24,16 @@ DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:sntr-seongnam-open-20270101@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:접수 시작: 성남 트레일 레이스 SNTR
+DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:daegwallyeong-winter-close-20270108@running.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270108
@@ -224,6 +234,16 @@ DESCRIPTION:https://www.cuk-sports.com/\n날짜는 바뀔 수 있어요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:asan-sinjeongho-close-20270331@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:접수 마감: 아산신정호 트레일런
+DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:jangsu-spring-day-20270402@running.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270402
@@ -231,6 +251,16 @@ DTEND;VALUE=DATE:20270405
 SUMMARY:장수트레일레이스 봄
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muuido-close-20270409@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:접수 마감: 무의도 국제트레일런
+DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -244,6 +274,36 @@ DESCRIPTION:https://srtrail.kr/75\n날짜는 바뀔 수 있어요. 공식
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:hanyang-doseong-close-20270410@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:접수 마감: 한양도성길 트레일런
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:asan-sinjeongho-day-20270417@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:아산신정호 트레일런
+DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sntr-seongnam-day-20270417@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:성남 트레일 레이스 SNTR
+DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:mudeung-day-20270418@running.gadeul
 DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270418
@@ -251,6 +311,16 @@ DTEND;VALUE=DATE:20270419
 SUMMARY:무등산 더블하트 트레일런
 DESCRIPTION:https://www.cuk-sports.com/\n날짜는 바뀔 수 있어요. 
  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hanyang-doseong-day-20270418@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:한양도성길 트레일런
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -281,6 +351,16 @@ DTEND;VALUE=DATE:20270503
 SUMMARY:덕유산 육십령 구천동 종주
 DESCRIPTION:http://koreatrail.net\n날짜는 바뀔 수 있어요. 공식
   안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:muuido-day-20270509@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:무의도 국제트레일런
+DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
