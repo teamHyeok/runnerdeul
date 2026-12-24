@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:반반 강진 러닝페스타
+BEGIN:VEVENT
+UID:gangjin-banban-close-20261228@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:접수 마감: 반반 강진 러닝페스타
+DESCRIPTION:https://2027banbanrun.gangjinsports.co.kr/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gangjin-banban-day-20270102@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:반반 강진 러닝페스타
+DESCRIPTION:https://2027banbanrun.gangjinsports.co.kr/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

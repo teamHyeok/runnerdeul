@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:부산 영도태종대트레일
+BEGIN:VEVENT
+UID:taejongdae-trail-close-20270320@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:접수 마감: 부산 영도태종대트레일
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=342\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taejongdae-trail-day-20270321@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:부산 영도태종대트레일
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=342\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
