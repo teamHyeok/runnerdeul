@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:소아암환우돕기 서울시민마라톤
+BEGIN:VEVENT
+UID:soaam-open-20270118@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:접수 시작: 소아암환우돕기 서울시민마라톤
+DESCRIPTION:https://soaam.runningdr.co.kr/main\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soaam-close-20270222@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270222
+DTEND;VALUE=DATE:20270223
+SUMMARY:접수 마감: 소아암환우돕기 서울시민마라톤
+DESCRIPTION:https://soaam.runningdr.co.kr/main\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soaam-day-20270516@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:소아암환우돕기 서울시민마라톤
+DESCRIPTION:https://soaam.runningdr.co.kr/main\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:발렌시아마라톤
+BEGIN:VEVENT
+UID:valencia-day-20271205@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:발렌시아마라톤
+DESCRIPTION:https://www.valenciaciudaddelrunning.com/en/marathon/registra
+ tion-info/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
+ 세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

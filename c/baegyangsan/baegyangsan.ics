@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:백양산 숲길건강달리기
+BEGIN:VEVENT
+UID:baegyangsan-open-20270101@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:접수 시작: 백양산 숲길건강달리기
+DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42017\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baegyangsan-close-20270430@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:접수 마감: 백양산 숲길건강달리기
+DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42017\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baegyangsan-day-20270530@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:백양산 숲길건강달리기
+DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42017\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

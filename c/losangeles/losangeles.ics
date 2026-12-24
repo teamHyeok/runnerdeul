@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:LA마라톤
+BEGIN:VEVENT
+UID:losangeles-day-20270307@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:LA마라톤
+DESCRIPTION:https://www.mccourtfoundation.org/event/los-angeles-marathon/
+ register/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

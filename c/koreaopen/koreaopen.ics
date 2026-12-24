@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:코리아 오픈 레이스
+BEGIN:VEVENT
+UID:koreaopen-close-20270131@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:접수 마감: 코리아 오픈 레이스
+DESCRIPTION:https://www.koreaopenrace.com/diorun/index.html\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:koreaopen-day-20270313@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:코리아 오픈 레이스
+DESCRIPTION:https://www.koreaopenrace.com/diorun/index.html\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

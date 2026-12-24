@@ -265,3 +265,7 @@ td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}td:f
 @media(max-width:380px){.ft .cols{gap:22px 16px}.res .srt{gap:12px}}
 @media(prefers-reduced-motion:reduce){.tick ul{animation:none}.tick .run{overflow-x:auto}*{scroll-behavior:auto!important}}
 @media print{.top nav,.ib,.tabs,.act,.tick,.sv,.flt{display:none!important}}
+
+/* this site only */
+/* 대회가 많아서 이름 목록을 옆으로 흘려요 */
+@media(min-width:901px){.every{grid-template-columns:minmax(0,1fr);gap:24px}.every ul{display:flex;flex-wrap:wrap;gap:0 24px}}
