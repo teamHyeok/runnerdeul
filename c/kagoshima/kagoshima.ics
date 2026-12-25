@@ -12,5 +12,10 @@ SUMMARY:가고시마마라톤
 DESCRIPTION:https://www.kagoshima-marathon.jp/entry/\n날짜는 바뀔 
  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:가고시마마라톤
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,206 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:러너들 강원 마라톤 대회
+BEGIN:VEVENT
+UID:snowtrail-close-20261231@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:접수 마감: 스노우 트레일 런 태백
+DESCRIPTION:http://snowtrail.kr\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chuncheon-samil-open-20270102@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:접수 시작: 춘천 3·1절 건강달리기
+DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daegwallyeong-winter-close-20270108@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:접수 마감: 대관령 시리즈 겨울편
+DESCRIPTION:https://daegwallyeongrun.com/ko\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:okgye-open-20270111@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:접수 시작: 강릉 옥계헌화로 11K 런
+DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheorwon-ttongbaram-close-20270115@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:접수 마감: 철원 똥바람 알통구보대회
+DESCRIPTION:https://winterrun.co.kr/\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cheorwon-ttongbaram-day-20270123@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:철원 똥바람 알통구보대회
+DESCRIPTION:https://winterrun.co.kr/\n날짜는 바뀔 수 있어요. 공
+ 식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:snowtrail-day-20270124@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:스노우 트레일 런 태백
+DESCRIPTION:http://snowtrail.kr\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daegwallyeong-winter-day-20270130@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:대관령 시리즈 겨울편
+DESCRIPTION:https://daegwallyeongrun.com/ko\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daegwallyeong-naked-day-20270131@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:평창 대관령 알몸마라톤
+DESCRIPTION:https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437c
+ f8\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soyanggang-close-20270212@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270212T090000Z
+DTEND:20270212T093000Z
+SUMMARY:접수 마감: 춘천소양강마라톤
+DESCRIPTION:https://ccpmarathon.kr/spring/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:okgye-close-20270215@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:접수 마감: 강릉 옥계헌화로 11K 런
+DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chuncheon-samil-close-20270219@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:접수 마감: 춘천 3·1절 건강달리기
+DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chuncheon-samil-day-20270301@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:춘천 3·1절 건강달리기
+DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:soyanggang-day-20270327@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:춘천소양강마라톤
+DESCRIPTION:https://ccpmarathon.kr/spring/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oxfam-trailwalker-close-20270415@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270415T080000Z
+DTEND:20270415T083000Z
+SUMMARY:접수 마감: 옥스팜 트레일워커
+DESCRIPTION:https://www.oxfamtrailwalker.or.kr/ko/otw2027\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:okgye-day-20270424@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:강릉 옥계헌화로 11K 런
+DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oxfam-trailwalker-day-20270522@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:옥스팜 트레일워커
+DESCRIPTION:https://www.oxfamtrailwalker.or.kr/ko/otw2027\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gyeongpo-open-20270614@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:접수 시작: 경포마라톤
+DESCRIPTION:http://www.xn--289av7rnxbd06bmrc.com\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gyeongpo-close-20270721@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+SUMMARY:접수 마감: 경포마라톤
+DESCRIPTION:http://www.xn--289av7rnxbd06bmrc.com\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gyeongpo-day-20271016@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:경포마라톤
+DESCRIPTION:http://www.xn--289av7rnxbd06bmrc.com\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

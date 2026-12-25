@@ -12,6 +12,11 @@ SUMMARY:접수 시작: 봄바람 유러닝페스타
 DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
  공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 시작: 봄바람 유러닝페스타
+TRIGGER:PT9H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:urunning-spring-day-20270327@running.gadeul
@@ -22,5 +27,10 @@ SUMMARY:봄바람 유러닝페스타
 DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
  공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:봄바람 유러닝페스타
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

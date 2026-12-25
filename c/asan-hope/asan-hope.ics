@@ -12,6 +12,11 @@ SUMMARY:접수 마감: 아산 희망나눔 마라톤
 DESCRIPTION:https://asanhope2027.imweb.me/\n날짜는 바뀔 수 있어
  요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 아산 희망나눔 마라톤
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-hope-day-20270321@running.gadeul
@@ -22,5 +27,10 @@ SUMMARY:아산 희망나눔 마라톤
 DESCRIPTION:https://asanhope2027.imweb.me/\n날짜는 바뀔 수 있어
  요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아산 희망나눔 마라톤
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

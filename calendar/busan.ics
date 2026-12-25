@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:러너들 부산 마라톤 대회
+BEGIN:VEVENT
+UID:baegyangsan-open-20270101@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:접수 시작: 백양산 숲길건강달리기
+DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dadaepo-day-20270314@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:부산다대포마라톤
+DESCRIPTION:https://dadaeporun.kr/main.php\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taejongdae-trail-close-20270320@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:접수 마감: 부산 영도태종대트레일
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=342\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taejongdae-trail-day-20270321@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:부산 영도태종대트레일
+DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=342\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gijang-day-20270418@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:기장바다마라톤
+DESCRIPTION:https://badarun.co.kr/ko/sub1_1.html\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baegyangsan-close-20270430@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:접수 마감: 백양산 숲길건강달리기
+DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baegyangsan-day-20270530@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:백양산 숲길건강달리기
+DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

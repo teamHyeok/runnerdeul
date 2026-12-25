@@ -1,0 +1,106 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:러너들 세계 8대 마라톤 일정과 신청 기간
+BEGIN:VEVENT
+UID:newyork-open-20270203@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270204
+SUMMARY:접수 시작: 뉴욕마라톤
+DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:newyork-close-20270224@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270225
+SUMMARY:접수 마감: 뉴욕마라톤
+DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:tokyo-day-20270307@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:도쿄마라톤
+DESCRIPTION:https://www.marathon.tokyo/en/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:boston-day-20270419@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270419
+DTEND;VALUE=DATE:20270420
+SUMMARY:보스턴마라톤
+DESCRIPTION:https://www.baa.org/races/boston-marathon/qualify/\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:london-day-20270424@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270426
+SUMMARY:런던마라톤
+DESCRIPTION:https://www.londonmarathonevents.co.uk/ballot\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:capetown-day-20270522@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270524
+SUMMARY:케이프타운마라톤
+DESCRIPTION:https://capetownmarathon.com/\n날짜는 바뀔 수 있어요
+ . 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sydney-day-20270829@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:시드니마라톤
+DESCRIPTION:https://www.tcssydneymarathon.com/sign-up\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:berlin-day-20270926@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:베를린마라톤
+DESCRIPTION:https://www.generali-berlin-marathon.com/en/registration/run\
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:chicago-day-20271010@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:시카고마라톤
+DESCRIPTION:https://www.chicagomarathon.com/apply/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:newyork-day-20271107@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:뉴욕마라톤
+DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

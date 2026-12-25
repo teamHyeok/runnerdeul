@@ -12,6 +12,11 @@ SUMMARY:접수 시작: 국립창원대 벚꽃 마라톤
 DESCRIPTION:https://run.cwnu.ac.kr/site/cwnurun\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 시작: 국립창원대 벚꽃 마라톤
+TRIGGER:PT9H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:changwon-univ-close-20270212@running.gadeul
@@ -22,6 +27,11 @@ SUMMARY:접수 마감: 국립창원대 벚꽃 마라톤
 DESCRIPTION:https://run.cwnu.ac.kr/site/cwnurun\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 국립창원대 벚꽃 마라톤
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:changwon-univ-day-20270404@running.gadeul
@@ -32,5 +42,10 @@ SUMMARY:국립창원대 벚꽃 마라톤
 DESCRIPTION:https://run.cwnu.ac.kr/site/cwnurun\n날짜는 바뀔 수 있
  어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:국립창원대 벚꽃 마라톤
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

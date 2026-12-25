@@ -12,6 +12,11 @@ SUMMARY:접수 마감: 아산신정호 트레일런
 DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
  안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 아산신정호 트레일런
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-sinjeongho-day-20270417@running.gadeul
@@ -22,5 +27,10 @@ SUMMARY:아산신정호 트레일런
 DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
  안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아산신정호 트레일런
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

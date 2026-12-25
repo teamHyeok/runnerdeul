@@ -12,5 +12,10 @@ SUMMARY:아산 이봉주 희망나눔 마라톤
 DESCRIPTION:https://sunmoonrun2027.imweb.me/\n날짜는 바뀔 수 있어
  요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:아산 이봉주 희망나눔 마라톤
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

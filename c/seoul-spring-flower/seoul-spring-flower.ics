@@ -12,6 +12,11 @@ SUMMARY:접수 시작: 서울봄꽃레이스
 DESCRIPTION:http://www.xn--js0b99nl8d01ed7b48jylb.kr/\n날짜는 바뀔 
  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 시작: 서울봄꽃레이스
+TRIGGER:PT9H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-spring-flower-close-20270315@running.gadeul
@@ -22,6 +27,11 @@ SUMMARY:접수 마감: 서울봄꽃레이스
 DESCRIPTION:http://www.xn--js0b99nl8d01ed7b48jylb.kr/\n날짜는 바뀔 
  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 서울봄꽃레이스
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-spring-flower-day-20270404@running.gadeul
@@ -32,5 +42,10 @@ SUMMARY:서울봄꽃레이스
 DESCRIPTION:http://www.xn--js0b99nl8d01ed7b48jylb.kr/\n날짜는 바뀔 
  수 있어요. 공식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울봄꽃레이스
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR

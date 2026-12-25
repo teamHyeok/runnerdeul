@@ -1,0 +1,126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:러너들 울산 마라톤 대회
+BEGIN:VEVENT
+UID:ulsan-couple-open-20270106@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270106T010000Z
+DTEND:20270106T013000Z
+SUMMARY:접수 시작: 울산커플마라톤
+DESCRIPTION:http://run.ksilbo.co.kr/main.html\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taehwagang-open-20270111@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270111T010000Z
+DTEND:20270111T013000Z
+SUMMARY:접수 시작: 태화강국제마라톤
+DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taehwagang-close-20270204@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART:20270204T090000Z
+DTEND:20270204T093000Z
+SUMMARY:접수 마감: 태화강국제마라톤
+DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ulsan-couple-close-20270214@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:접수 마감: 울산커플마라톤
+DESCRIPTION:http://run.ksilbo.co.kr/main.html\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ulsan-runfesta-close-20270226@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:접수 마감: 울산 런 페스타
+DESCRIPTION:http://www.ulsanrunfesta.com\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:taehwagang-day-20270327@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:태화강국제마라톤
+DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeongnam-9peaks-open-20270401@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:접수 시작: 영남알프스 9봉 트레일 레이스
+DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gorae-day-20270411@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:울산 고래마라톤
+DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42041\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ulsan-couple-day-20270425@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:울산커플마라톤
+DESCRIPTION:http://run.ksilbo.co.kr/main.html\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ulsan-runfesta-day-20270516@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:울산 런 페스타
+DESCRIPTION:http://www.ulsanrunfesta.com\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeongnam-9peaks-close-20270630@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:접수 마감: 영남알프스 9봉 트레일 레이스
+DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeongnam-9peaks-day-20270814@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:영남알프스 9봉 트레일 레이스
+DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

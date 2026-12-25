@@ -12,6 +12,11 @@ SUMMARY:접수 시작: 쿨밸리트레일레이스
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 시작: 쿨밸리트레일레이스
+TRIGGER:PT9H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coolvalley-close-20270531@running.gadeul
@@ -22,6 +27,11 @@ SUMMARY:접수 마감: 쿨밸리트레일레이스
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 쿨밸리트레일레이스
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:coolvalley-day-20270718@running.gadeul
@@ -32,5 +42,10 @@ SUMMARY:쿨밸리트레일레이스
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
  식 안내를 확인하세요.
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:쿨밸리트레일레이스
+TRIGGER:-PT14H
+END:VALARM
 END:VEVENT
 END:VCALENDAR
