@@ -10,17 +10,18 @@ DTSTART:20270106T070000Z
 DTEND:20270106T073000Z
 SUMMARY:접수 마감: 부천국제10km로드레이스
 DESCRIPTION:http://bskrun.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/buch
+ eon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 부천국제10km로드레이스
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 부천국제10km로드레이스
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:부천국제10km로드레이스
 DESCRIPTION:http://bskrun.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/buch
+ eon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:부천국제10km로드레이스
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:부천국제10km로드레이스

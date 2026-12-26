@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:정서진아라뱃길 마라톤
+BEGIN:VEVENT
+UID:jeongseojin-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:정서진아라뱃길 마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.5에 접수를 시작했어요.\nhttp:
+ //www.jeongseojin.co.kr\n정리한 쪽: https://runnerdeul.com/c/jeongse
+ ojin/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:정서진아라뱃길 마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

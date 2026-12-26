@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:구미 박정희 마라톤
 DESCRIPTION:https://gumipchmarathon.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/gumi/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:구미 박정희 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:구미 박정희 마라톤

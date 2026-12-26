@@ -10,7 +10,8 @@ DTSTART:20270125T010000Z
 DTEND:20270125T013000Z
 SUMMARY:접수 시작: 새벽강변 국제마라톤
 DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/dawn-river/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,17 +31,18 @@ DTSTART:20270302T070000Z
 DTEND:20270302T073000Z
 SUMMARY:접수 마감: 새벽강변 국제마라톤
 DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/dawn-river/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 새벽강변 국제마라톤
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 새벽강변 국제마라톤
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -50,8 +52,14 @@ DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:새벽강변 국제마라톤
 DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/dawn-river/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:새벽강변 국제마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:새벽강변 국제마라톤

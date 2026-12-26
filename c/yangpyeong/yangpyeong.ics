@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:양평 이봉주 남한강마라톤
+BEGIN:VEVENT
+UID:yangpyeong-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:양평이봉주마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.10에 접수를 시작했어요.\nhttp
+ s://www.hangangmarathon.net/new_sub01/page01.php\n정리한 쪽: https:/
+ /runnerdeul.com/c/yangpyeong/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:양평이봉주마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

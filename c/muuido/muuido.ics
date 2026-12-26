@@ -10,17 +10,18 @@ DTSTART:20270409T090000Z
 DTEND:20270409T093000Z
 SUMMARY:접수 마감: 무의도 국제트레일런
 DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/muuido/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 무의도 국제트레일런
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 무의도 국제트레일런
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:무의도 국제트레일런
 DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/muuido/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:무의도 국제트레일런
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:무의도 국제트레일런

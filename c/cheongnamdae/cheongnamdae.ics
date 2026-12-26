@@ -10,7 +10,8 @@ DTSTART:20261231T150000Z
 DTEND:20261231T153000Z
 SUMMARY:접수 시작: 청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,17 +31,18 @@ DTSTART:20270228T035900Z
 DTEND:20270228T042900Z
 SUMMARY:접수 마감: 청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 청남대 울트라마라톤
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 청남대 울트라마라톤
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -50,8 +52,14 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청남대 울트라마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:청남대 울트라마라톤

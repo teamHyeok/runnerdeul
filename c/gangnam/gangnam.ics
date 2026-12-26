@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:강남국제평화마라톤
+BEGIN:VEVENT
+UID:gangnam-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:강남국제평화마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.8.5에 접수를 시작했어요.\nhttps
+ ://peacemarathon.co.kr/info/outline.php\n정리한 쪽: https://runnerde
+ ul.com/c/gangnam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:강남국제평화마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

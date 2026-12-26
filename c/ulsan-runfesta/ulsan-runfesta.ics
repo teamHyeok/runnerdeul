@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:접수 마감: 울산 런 페스타
 DESCRIPTION:http://www.ulsanrunfesta.com\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/ulsan-runfesta/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 울산 런 페스타
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 울산 런 페스타
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:울산 런 페스타
 DESCRIPTION:http://www.ulsanrunfesta.com\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/ulsan-runfesta/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:울산 런 페스타
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:울산 런 페스타

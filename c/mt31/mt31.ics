@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:머니투데이 삼일절 마라톤
 DESCRIPTION:https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7
- d9\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ d9\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/mt31/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:머니투데이 삼일절 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:머니투데이 삼일절 마라톤

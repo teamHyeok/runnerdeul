@@ -10,7 +10,8 @@ DTSTART:20270101T030000Z
 DTEND:20270101T033000Z
 SUMMARY:접수 시작: 성남 트레일 레이스 SNTR
 DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:성남 트레일 레이스 SNTR
 DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:성남 트레일 레이스 SNTR
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:성남 트레일 레이스 SNTR

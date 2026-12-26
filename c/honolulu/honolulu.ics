@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:호놀룰루마라톤
 DESCRIPTION:https://www.honolulumarathon.org/get-ready/how-to-enter/\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/honolulu/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:호놀룰루마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:호놀룰루마라톤

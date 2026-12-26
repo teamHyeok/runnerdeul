@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:울릉도 국제 트레일러닝
 DESCRIPTION:https://www.osk.run/46\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ ulleung/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:울릉도 국제 트레일러닝
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:울릉도 국제 트레일러닝

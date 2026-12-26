@@ -10,17 +10,18 @@ DTSTART:20270415T080000Z
 DTEND:20270415T083000Z
 SUMMARY:접수 마감: 옥스팜 트레일워커
 DESCRIPTION:https://www.oxfamtrailwalker.or.kr/ko/otw2027\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/oxfam-trailwalker/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 옥스팜 트레일워커
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 옥스팜 트레일워커
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:옥스팜 트레일워커
 DESCRIPTION:https://www.oxfamtrailwalker.or.kr/ko/otw2027\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/oxfam-trailwalker/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:옥스팜 트레일워커
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:옥스팜 트레일워커

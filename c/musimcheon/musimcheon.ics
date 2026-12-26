@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 청주 무심천 마라톤
 DESCRIPTION:https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc
- 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 청주 무심천 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 청주 무심천 마라톤
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:청주 무심천 마라톤
 DESCRIPTION:https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc
- 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청주 무심천 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:청주 무심천 마라톤

@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:접수 시작: 디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:접수 마감: 디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 디트레일 스프링 인 대덕
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 디트레일 스프링 인 대덕
@@ -40,8 +47,14 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:디트레일 스프링 인 대덕
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:디트레일 스프링 인 대덕

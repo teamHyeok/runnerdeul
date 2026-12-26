@@ -5,2584 +5,2838 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들
 BEGIN:VEVENT
 UID:seongju-open-20261228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261228T020000Z
 DTEND:20261228T023000Z
 SUMMARY:접수 시작: 성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gangjin-banban-close-20261228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261228T070000Z
 DTEND:20261228T073000Z
 SUMMARY:접수 마감: 반반 강진 러닝페스타
 DESCRIPTION:https://2027banbanrun.gangjinsports.co.kr/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/gangjin-banban/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongam-cherry-open-20261228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:접수 시작: 영암벚꽃 전국마라톤
 DESCRIPTION:https://yeongamrun.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yeongam-cherry/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:urunning-spring-open-20261228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:접수 시작: 봄바람 유러닝페스타
 DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/urunning-spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seongju-close-20261230@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:접수 마감: 성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:buan-open-20261230@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261229T151000Z
 DTEND:20261229T154000Z
 SUMMARY:접수 시작: 부안해변마라톤
 DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/buan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musimcheon-noeul-close-20261230@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261229T210000Z
 DTEND:20261229T213000Z
 SUMMARY:접수 마감: 무심천 노을 마라톤
 DESCRIPTION:https://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b025
- 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-noeul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:okinawa-close-20261230@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:접수 마감: 오키나와마라톤
 DESCRIPTION:https://okinawa-marathon.com/entry/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/okinawa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongju-close-20261231@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 영주소백산마라톤
 DESCRIPTION:https://www.sobaekmarathon.go.kr/yeongju/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/yeongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musimcheon-close-20261231@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 청주 무심천 마라톤
 DESCRIPTION:https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc
- 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jecheon-naked-close-20261231@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261231T090000Z
 DTEND:20261231T093000Z
 SUMMARY:접수 마감: 제천 의림지 알몸마라톤
 DESCRIPTION:http://jcaaf.com/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/jecheon
+ -naked/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musimcheon-sat-close-20261231@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 무심천 투데이 마라톤 (토)
 DESCRIPTION:https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff6
- 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-sat/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:snowtrail-close-20261231@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 스노우 트레일 런 태백
 DESCRIPTION:http://snowtrail.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/snow
+ trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newyear-day-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:새해일출런
 DESCRIPTION:http://www.xn--zl2bt5ndwfh3g20k.kr/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyear/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongdeok-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:접수 시작: 영덕해변전국마라톤
 DESCRIPTION:http://www.runmp.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/yeon
+ gdeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baegyangsan-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:접수 시작: 백양산 숲길건강달리기
 DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/baegyangsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sntr-seongnam-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270101T030000Z
 DTEND:20270101T033000Z
 SUMMARY:접수 시작: 성남 트레일 레이스 SNTR
 DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cheongnamdae-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20261231T150000Z
 DTEND:20261231T153000Z
 SUMMARY:접수 시작: 청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitgoeul-ultra-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:접수 시작: 빛고을 울트라마라톤
 DESCRIPTION:http://gj100k.org/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/bitg
+ oeul-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtrail-daedeok-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:접수 시작: 디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gangjin-banban-day-20270102@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:반반 강진 러닝페스타
 DESCRIPTION:https://2027banbanrun.gangjinsports.co.kr/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/gangjin-banban/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chuncheon-samil-open-20270102@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:접수 시작: 춘천 3·1절 건강달리기
 DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/chuncheon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daegu-naked-day-20270103@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:전국새해알몸마라톤
 DESCRIPTION:http://r.dgrunner.co.kr/run/9000.asp?T=1\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/daegu-naked/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-steel-open-20270104@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:접수 시작: 포항철강마라톤
 DESCRIPTION:http://phsteelrun.com/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/pohang-steel/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:burningrun-open-20270104@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270104T010000Z
 DTEND:20270104T013000Z
 SUMMARY:접수 시작: 버닝런
 DESCRIPTION:http://www.burningrun.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/burningrun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yangcheon-open-20270105@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270105T010000Z
 DTEND:20270105T013000Z
 SUMMARY:접수 시작: 양천마라톤
 DESCRIPTION:https://ycrun.com/main\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yangcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bucheon-close-20270106@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270106T070000Z
 DTEND:20270106T073000Z
 SUMMARY:접수 마감: 부천국제10km로드레이스
 DESCRIPTION:http://bskrun.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/buch
+ eon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsan-couple-open-20270106@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270106T010000Z
 DTEND:20270106T013000Z
 SUMMARY:접수 시작: 울산커플마라톤
 DESCRIPTION:http://run.ksilbo.co.kr/main.html\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/ulsan-couple/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geumsan-free10k-close-20270107@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:접수 마감: 전마협 새해 맞이 무료 초청 10km 런
 DESCRIPTION:https://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154f
- c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan-free10k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daegwallyeong-winter-close-20270108@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: 대관령 시리즈 겨울편
 DESCRIPTION:https://daegwallyeongrun.com/ko\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/daegwallyeong-winter/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bulamsan-trail-close-20270108@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:접수 마감: 서울 불암산트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=337\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/bulamsan-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bulamsan-trail-day-20270109@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:서울 불암산트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=337\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/bulamsan-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeosu-day-20270110@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:여수해양마라톤
 DESCRIPTION:http://ysmarathon.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yeosu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jecheon-naked-day-20270110@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:제천 의림지 알몸마라톤
 DESCRIPTION:http://jcaaf.com/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/jecheon
+ -naked/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geumsan-winter-day-20270110@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:전마협 새해 동계 마라톤
 DESCRIPTION:https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566
- af\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ af\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan-winter/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pilgrim222-open-20270110@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:접수 시작: 성지순례 222 울트라마라톤
 DESCRIPTION:https://cprun222k.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ pilgrim222/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taehwagang-open-20270111@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270111T010000Z
 DTEND:20270111T013000Z
 SUMMARY:접수 시작: 태화강국제마라톤
 DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/taehwagang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:okgye-open-20270111@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:접수 시작: 강릉 옥계헌화로 11K 런
 DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/okgye/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:changwon-univ-open-20270111@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:접수 시작: 국립창원대 벚꽃 마라톤
 DESCRIPTION:https://run.cwnu.ac.kr/site/cwnurun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/changwon-univ/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeju-mbc-open-20270111@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270111T050000Z
 DTEND:20270111T053000Z
 SUMMARY:접수 시작: 제주MBC 국제평화마라톤
 DESCRIPTION:http://43marathon.jejumbc.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/jeju-mbc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goyang-open-20270114@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:접수 시작: 고양특례시 하프마라톤
 DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kiho-close-20270115@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:접수 마감: 동계훈련마라톤
 DESCRIPTION:https://kihogprun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ kiho/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cheorwon-ttongbaram-close-20270115@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:접수 마감: 철원 똥바람 알통구보대회
 DESCRIPTION:https://winterrun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ cheorwon-ttongbaram/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geumsan-free10k-day-20270116@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:전마협 새해 맞이 무료 초청 10km 런
 DESCRIPTION:https://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154f
- c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan-free10k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:polarbear-close-20270117@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:접수 마감: 북극곰 마라톤
 DESCRIPTION:http://polarbearrun.kr\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ polarbear/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hongkong-day-20270117@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:홍콩마라톤
 DESCRIPTION:https://www.hkmarathon.com/race-information\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //runnerdeul.com/c/hongkong/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soaam-open-20270118@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270118T010000Z
 DTEND:20270118T013000Z
 SUMMARY:접수 시작: 소아암환우돕기 서울시민마라톤
 DESCRIPTION:https://soaam.runningdr.co.kr/main\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/soaam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeongeup-close-20270120@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:접수 마감: 정읍동학마라톤
 DESCRIPTION:http://jp.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/jeongeup/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeonbuk31-close-20270120@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270120
 DTEND;VALUE=DATE:20270121
 SUMMARY:접수 마감: 전북 3.1절 마라톤
 DESCRIPTION:https://jbrun31.com/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/jeon
+ buk31/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:polarbear-day-20270123@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:북극곰 마라톤
 DESCRIPTION:http://polarbearrun.kr\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ polarbear/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cheorwon-ttongbaram-day-20270123@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:철원 똥바람 알통구보대회
 DESCRIPTION:https://winterrun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ cheorwon-ttongbaram/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:snowtrail-day-20270124@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:스노우 트레일 런 태백
 DESCRIPTION:http://snowtrail.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/snow
+ trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dawn-river-open-20270125@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270125T010000Z
 DTEND:20270125T013000Z
 SUMMARY:접수 시작: 새벽강변 국제마라톤
 DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/dawn-river/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choco-run-close-20270127@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270128
 SUMMARY:접수 마감: 초코런
 DESCRIPTION:http://www.chocorun.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ choco-run/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seodaemun-close-20270128@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:접수 마감: 서대문독립민주마라톤
 DESCRIPTION:https://sdmrun.com/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seod
+ aemun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kiho-day-20270130@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:동계훈련마라톤
 DESCRIPTION:https://kihogprun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ kiho/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daegwallyeong-winter-day-20270130@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:대관령 시리즈 겨울편
 DESCRIPTION:https://daegwallyeongrun.com/ko\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/daegwallyeong-winter/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sanbul-close-20270131@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:접수 마감: 산불조심한국 서울마라톤
 DESCRIPTION:http://www.nobulrun.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ sanbul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daegwallyeong-naked-day-20270131@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:평창 대관령 알몸마라톤
 DESCRIPTION:https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437c
- f8\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ f8\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/daegwallyeong-naked/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sejong10k-close-20270131@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:접수 마감: 런텐 세종 전국 10K
 DESCRIPTION:http://runten.co.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sejo
+ ng10k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:koreaopen-close-20270131@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:접수 마감: 코리아 오픈 레이스
 DESCRIPTION:https://www.koreaopenrace.com/diorun/index.html\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://runnerdeul.com/c/koreaopen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-steel-close-20270131@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:접수 마감: 포항철강마라톤
 DESCRIPTION:http://phsteelrun.com/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/pohang-steel/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yangcheon-close-20270131@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:접수 마감: 양천마라톤
 DESCRIPTION:https://ycrun.com/main\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yangcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geoje-open-20270201@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270201T010000Z
 DTEND:20270201T013000Z
 SUMMARY:접수 시작: 거제100K
 DESCRIPTION:https://geoje100.creatorlink.net/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/geoje/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newyork-open-20270203@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:접수 시작: 뉴욕마라톤
 DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyork/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taehwagang-close-20270204@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270204T090000Z
 DTEND:20270204T093000Z
 SUMMARY:접수 마감: 태화강국제마라톤
 DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/taehwagang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:incheon-samil-close-20270205@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:접수 마감: 3·1절 108주년 기념 마라톤
 DESCRIPTION:https://31day.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/inch
+ eon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jangsu-fall-open-20270210@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:접수 시작: 장수트레일레이스 가을
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ jangsu-fall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soyanggang-close-20270212@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270212T090000Z
 DTEND:20270212T093000Z
 SUMMARY:접수 마감: 춘천소양강마라톤
 DESCRIPTION:https://ccpmarathon.kr/spring/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/soyanggang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:changwon-univ-close-20270212@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270212
 DTEND;VALUE=DATE:20270213
 SUMMARY:접수 마감: 국립창원대 벚꽃 마라톤
 DESCRIPTION:https://run.cwnu.ac.kr/site/cwnurun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/changwon-univ/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goheung-day-20270213@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:고흥 누리호 마라톤
 DESCRIPTION:https://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd1
- 68\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 68\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/goheung/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bungeoppang-close-20270213@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270213T080000Z
 DTEND:20270213T083000Z
 SUMMARY:접수 마감: 대구 붕어빵트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=339\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/bungeoppang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:romantic-close-20270214@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:접수 마감: 낭만러너마라톤
 DESCRIPTION:http://hope-young.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/roma
+ ntic/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsan-couple-close-20270214@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:접수 마감: 울산커플마라톤
 DESCRIPTION:http://run.ksilbo.co.kr/main.html\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/ulsan-couple/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:choco-run-day-20270214@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:초코런
 DESCRIPTION:http://www.chocorun.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ choco-run/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bungeoppang-day-20270214@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:대구 붕어빵트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=339\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/bungeoppang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:okgye-close-20270215@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:접수 마감: 강릉 옥계헌화로 11K 런
 DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/okgye/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goyang-close-20270219@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:접수 마감: 고양특례시 하프마라톤
 DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chuncheon-samil-close-20270219@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:접수 마감: 춘천 3·1절 건강달리기
 DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/chuncheon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:romantic-day-20270220@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:낭만러너마라톤
 DESCRIPTION:http://hope-young.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/roma
+ ntic/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:miryang-day-20270220@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:밀양아리랑마라톤
 DESCRIPTION:https://www.miryangmarathon.com/home.php\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/miryang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musimcheon-noeul-day-20270220@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:무심천 노을 마라톤
 DESCRIPTION:https://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b025
- 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-noeul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musimcheon-sat-day-20270220@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:무심천 투데이 마라톤 (토)
 DESCRIPTION:https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff6
- 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-sat/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goguryeo-day-20270221@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:고구려마라톤
 DESCRIPTION:https://runable.me/competition\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/goguryeo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:musimcheon-day-20270221@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:청주 무심천 마라톤
 DESCRIPTION:https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc
- 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kyoto-day-20270221@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:교토마라톤
 DESCRIPTION:https://kyoto-marathon.com/runner/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/kyoto/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:okinawa-day-20270221@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:오키나와마라톤
 DESCRIPTION:https://okinawa-marathon.com/entry/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/okinawa/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kumamoto-day-20270221@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:구마모토성마라톤
 DESCRIPTION:https://kumamotojyo-marathon.jp/entry.php\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/kumamoto/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeouido-close-20270222@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:접수 마감: 여의도 벚꽃마라톤
 DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42046\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/yeouido/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soaam-close-20270222@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:접수 마감: 소아암환우돕기 서울시민마라톤
 DESCRIPTION:https://soaam.runningdr.co.kr/main\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/soaam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gimhae-buchu-close-20270224@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:접수 마감: 김해 부추 마라톤
 DESCRIPTION:https://www.gimhae-buchu.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/gimhae-buchu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newyork-close-20270224@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:접수 마감: 뉴욕마라톤
 DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyork/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsan-runfesta-close-20270226@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270226
 DTEND;VALUE=DATE:20270227
 SUMMARY:접수 마감: 울산 런 페스타
 DESCRIPTION:http://www.ulsanrunfesta.com\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/ulsan-runfesta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sejong10k-day-20270227@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:런텐 세종 전국 10K
 DESCRIPTION:http://runten.co.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sejo
+ ng10k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:donggye-day-20270227@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:동계 국제마라톤
 DESCRIPTION:https://dkrun.co.kr/main\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ donggye/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daegu-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:대구마라톤
 DESCRIPTION:https://daegumarathon.daegu.go.kr/kor/index.do\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/daegu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeongeup-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:정읍동학마라톤
 DESCRIPTION:http://jp.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/jeongeup/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sanbul-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:산불조심한국 서울마라톤
 DESCRIPTION:http://www.nobulrun.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ sanbul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:suwon-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:경기수원국제하프마라톤
 DESCRIPTION:http://ggimarathon.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ suwon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ahnjunggeun-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 안중근평화마라톤
 DESCRIPTION:http://ajgrun.kr/info/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ ahnjunggeun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeonbuk31-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:전북 3.1절 마라톤
 DESCRIPTION:https://jbrun31.com/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/jeon
+ buk31/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newspring-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 안양천 새봄맞이 마라톤
 DESCRIPTION:http://new-spring.kr/\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/new
+ spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:buan-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270228T090000Z
 DTEND:20270228T093000Z
 SUMMARY:접수 마감: 부안해변마라톤
 DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/buan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seocheon-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270228T070000Z
 DTEND:20270228T073000Z
 SUMMARY:접수 마감: 서천마라톤
 DESCRIPTION:https://scrun.co.kr/main\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ seocheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongam-cherry-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 영암벚꽃 전국마라톤
 DESCRIPTION:https://yeongamrun.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yeongam-cherry/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cheongnamdae-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270228T035900Z
 DTEND:20270228T042900Z
 SUMMARY:접수 마감: 청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul17summit-close-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:접수 마감: 서울 울트라 트레일 17 서밋
 DESCRIPTION:http://koreatrail.net/home/main.php?link=csno&csno=0317084044
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/seoul17summit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:오사카마라톤
 DESCRIPTION:https://www.osaka-marathon.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/osaka/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seodaemun-day-20270301@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:서대문독립민주마라톤
 DESCRIPTION:https://sdmrun.com/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seod
+ aemun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mt31-day-20270301@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:머니투데이 삼일절 마라톤
 DESCRIPTION:https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7
- d9\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ d9\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/mt31/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:incheon-samil-day-20270301@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:3·1절 108주년 기념 마라톤
 DESCRIPTION:https://31day.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/inch
+ eon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chuncheon-samil-day-20270301@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:춘천 3·1절 건강달리기
 DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/chuncheon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coolvalley-open-20270301@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:접수 시작: 쿨밸리트레일레이스
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ coolvalley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:burningrun-close-20270302@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270302T050000Z
 DTEND:20270302T053000Z
 SUMMARY:접수 마감: 버닝런
 DESCRIPTION:http://www.burningrun.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/burningrun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dawn-river-close-20270302@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270302T070000Z
 DTEND:20270302T073000Z
 SUMMARY:접수 마감: 새벽강변 국제마라톤
 DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/dawn-river/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:songdo-bongju-close-20270305@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:접수 마감: 인천송도 이봉주마라톤
 DESCRIPTION:https://runsongdo.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ songdo-bongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newspring-day-20270306@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:안양천 새봄맞이 마라톤
 DESCRIPTION:http://new-spring.kr/\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/new
+ spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gimhae-buchu-day-20270306@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:김해 부추 마라톤
 DESCRIPTION:https://www.gimhae-buchu.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/gimhae-buchu/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:daejeon-speedrun-day-20270306@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:대전트레일 스피드런
 DESCRIPTION:https://srtrail.kr/28\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/dae
+ jeon-speedrun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gwanaksan-trail-close-20270306@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:접수 마감: 서울 관악산트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=341\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/gwanaksan-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gumi-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:구미 박정희 마라톤
 DESCRIPTION:https://gumipchmarathon.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/gumi/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ahnjunggeun-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:안중근평화마라톤
 DESCRIPTION:http://ajgrun.kr/info/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ ahnjunggeun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:muju-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:무주 반딧불 하프마라톤
 DESCRIPTION:https://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a542
- 27\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 27\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/muju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bucheon-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:부천국제10km로드레이스
 DESCRIPTION:http://bskrun.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/buch
+ eon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:youngrace-close-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:접수 마감: 청춘레이스
 DESCRIPTION:http://youngrace.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/youn
+ grace/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nanum-seoul-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:나눔레이스 in 서울
 DESCRIPTION:https://k-player.or.kr/seoul2027\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/nanum-seoul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gwanaksan-trail-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:서울 관악산트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=341\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/gwanaksan-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:tokyo-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:도쿄마라톤
 DESCRIPTION:https://www.marathon.tokyo/en/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/tokyo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kagoshima-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:가고시마마라톤
 DESCRIPTION:https://www.kagoshima-marathon.jp/entry/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/kagoshima/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:losangeles-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:LA마라톤
 DESCRIPTION:https://www.mccourtfoundation.org/event/los-angeles-marathon/
  register/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://runnerdeul.com/c/losangeles/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:namsan-close-20270310@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270310
 DTEND;VALUE=DATE:20270311
 SUMMARY:접수 마감: 남산 우정마라톤
 DESCRIPTION:http://koreatrail.net\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/nam
+ san/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:koreaopen-day-20270313@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:코리아 오픈 레이스
 DESCRIPTION:https://www.koreaopenrace.com/diorun/index.html\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://runnerdeul.com/c/koreaopen/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:changnyeong-day-20270313@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:창녕부곡온천마라톤
 DESCRIPTION:https://cngmarathon.co.kr/ko/\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/changnyeong/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geumsan-day-20270313@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:금산 인삼 웰빙 마라톤
 DESCRIPTION:https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f
- 29\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 29\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seongju-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dadaepo-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:부산다대포마라톤
 DESCRIPTION:https://dadaeporun.kr/main.php\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/dadaepo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:youngrace-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:청춘레이스
 DESCRIPTION:http://youngrace.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/youn
+ grace/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icheon-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:이천 도자기 마라톤
 DESCRIPTION:https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa
- 23\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 23\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/icheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:namsan-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:남산 우정마라톤
 DESCRIPTION:http://koreatrail.net\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/nam
+ san/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nagoya-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:나고야 위민스 마라톤
 DESCRIPTION:https://womens-marathon.nagoya/en/entry/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/nagoya/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:barcelona-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:바르셀로나마라톤
 DESCRIPTION:https://zurichmaratobarcelona.es/en/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/barcelona/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-spring-flower-close-20270315@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270316
 SUMMARY:접수 마감: 서울봄꽃레이스
 DESCRIPTION:http://www.xn--js0b99nl8d01ed7b48jylb.kr/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/seoul-spring-flower/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeouido-day-20270320@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:여의도 벚꽃마라톤
 DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42046\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/yeouido/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-steel-day-20270320@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:포항철강마라톤
 DESCRIPTION:http://phsteelrun.com/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/pohang-steel/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-hope-close-20270320@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:접수 마감: 아산 희망나눔 마라톤
 DESCRIPTION:https://asanhope2027.imweb.me/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/asan-hope/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taejongdae-trail-close-20270320@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:접수 마감: 부산 영도태종대트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=342\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/taejongdae-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-day-20270321@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:서울마라톤
 DESCRIPTION:https://www.seoul-marathon.com/90\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/seoul/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-hope-day-20270321@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:아산 희망나눔 마라톤
 DESCRIPTION:https://asanhope2027.imweb.me/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/asan-hope/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdj-close-20270321@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:접수 마감: 김대중 평화 마라톤
 DESCRIPTION:http://kdjrun.kr/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/kdj/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taejongdae-trail-day-20270321@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:부산 영도태종대트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=342\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/taejongdae-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongdeok-close-20270325@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270325T070000Z
 DTEND:20270325T073000Z
 SUMMARY:접수 마감: 영덕해변전국마라톤
 DESCRIPTION:http://www.runmp.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/yeon
+ gdeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:taehwagang-day-20270327@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:태화강국제마라톤
 DESCRIPTION:https://marathon.iusm.co.kr/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/taehwagang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kdj-day-20270327@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:김대중 평화 마라톤
 DESCRIPTION:http://kdjrun.kr/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/kdj/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soyanggang-day-20270327@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:춘천소양강마라톤
 DESCRIPTION:https://ccpmarathon.kr/spring/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/soyanggang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:urunning-spring-day-20270327@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:봄바람 유러닝페스타
 DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/urunning-spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hapcheon-day-20270328@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:합천벚꽃마라톤
 DESCRIPTION:https://hcmrt.or.kr/ko/sub1_2.html\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/hapcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goyang-day-20270328@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:고양특례시 하프마라톤
 DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:masan315-day-20270328@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:3.15마라톤
 DESCRIPTION:http://www.masanmarathon.or.kr/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/masan315/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeonggwang-day-20270328@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:영광광풍마라톤
 DESCRIPTION:https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e
- 7a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 7a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/yeonggwang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeju-mbc-day-20270328@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:제주MBC 국제평화마라톤
 DESCRIPTION:http://43marathon.jejumbc.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/jeju-mbc/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mudeung-close-20270330@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270330
 DTEND;VALUE=DATE:20270331
 SUMMARY:접수 마감: 무등산 더블하트 트레일런
 DESCRIPTION:https://www.cuk-sports.com/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/mudeung/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:worldrun-close-20270331@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:접수 마감: 월드런 마라톤 페스타
 DESCRIPTION:https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d63
- 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/worldrun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-sinjeongho-close-20270331@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:접수 마감: 아산신정호 트레일런
 DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/asan
+ -sinjeongho/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pilgrim222-close-20270331@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:접수 마감: 성지순례 222 울트라마라톤
 DESCRIPTION:https://cprun222k.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ pilgrim222/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongnam-9peaks-open-20270401@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 SUMMARY:접수 시작: 영남알프스 9봉 트레일 레이스
 DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/yeongnam-9peaks/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jangsu-spring-day-20270402@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270405
 SUMMARY:장수트레일레이스 봄
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ jangsu-spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:burningrun-day-20270403@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:버닝런
 DESCRIPTION:http://www.burningrun.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/burningrun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongam-cherry-day-20270403@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:영암벚꽃 전국마라톤
 DESCRIPTION:https://yeongamrun.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yeongam-cherry/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongju-day-20270404@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:영주소백산마라톤
 DESCRIPTION:https://www.sobaekmarathon.go.kr/yeongju/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/yeongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anyangcheon-cherry-close-20270404@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:접수 마감: 안양천 벚꽃 마라톤
 DESCRIPTION:http://flowerrun.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/anya
+ ngcheon-cherry/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-spring-flower-day-20270404@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:서울봄꽃레이스
 DESCRIPTION:http://www.xn--js0b99nl8d01ed7b48jylb.kr/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/seoul-spring-flower/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:changwon-univ-day-20270404@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:국립창원대 벚꽃 마라톤
 DESCRIPTION:https://run.cwnu.ac.kr/site/cwnurun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/changwon-univ/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nanum-goyang-day-20270404@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:나눔레이스 in 고양
 DESCRIPTION:https://k-player.or.kr/goyang2027\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/nanum-goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jeju-trail-day-20270408@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270412
 SUMMARY:제주국제트레일러닝
 DESCRIPTION:https://www.jejutrail.com/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/jeju-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:muuido-close-20270409@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270409T090000Z
 DTEND:20270409T093000Z
 SUMMARY:접수 마감: 무의도 국제트레일런
 DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/muuido/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:worldrun-day-20270410@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:월드런 마라톤 페스타
 DESCRIPTION:https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d63
- 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/worldrun/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yangcheon-day-20270410@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:양천마라톤
 DESCRIPTION:https://ycrun.com/main\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yangcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gimje-trail-day-20270410@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:김제트레일레이스
 DESCRIPTION:https://srtrail.kr/75\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/gim
+ je-trail/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hanyang-doseong-close-20270410@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270410T080000Z
 DTEND:20270410T083000Z
 SUMMARY:접수 마감: 한양도성길 트레일런
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/hanyang-doseong/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:cheongnamdae-day-20270410@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:incheon-k-day-20270411@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:인천 K-마라톤
 DESCRIPTION:https://k-player.or.kr/incheon2027/rules\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/incheon-k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:buan-day-20270411@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:부안해변마라톤
 DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/buan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gorae-day-20270411@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:울산 고래마라톤
 DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42041\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/gorae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:anyangcheon-cherry-day-20270411@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:안양천 벚꽃 마라톤
 DESCRIPTION:http://flowerrun.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/anya
+ ngcheon-cherry/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongnam-day-20270411@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:영남일보 국제 하프마라톤
 DESCRIPTION:http://ynmarathon.kr/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/yeongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oxfam-trailwalker-close-20270415@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270415T080000Z
 DTEND:20270415T083000Z
 SUMMARY:접수 마감: 옥스팜 트레일워커
 DESCRIPTION:https://www.oxfamtrailwalker.or.kr/ko/otw2027\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/oxfam-trailwalker/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hanbat-ultra-close-20270416@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:접수 마감: 대전한밭 울트라마라톤
 DESCRIPTION:http://dhultra.kr/run/9000.asp?T=1\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/hanbat-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:muan-day-20270417@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:무안 해안 노을길 마라톤
 DESCRIPTION:https://mara1080.com/event/8f263431-f721-425d-b16a-e20727c3e1
- 1e\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 1e\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/muan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-sinjeongho-day-20270417@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:아산신정호 트레일런
 DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/asan
+ -sinjeongho/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sntr-seongnam-day-20270417@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:성남 트레일 레이스 SNTR
 DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul17summit-day-20270417@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 SUMMARY:서울 울트라 트레일 17 서밋
 DESCRIPTION:http://koreatrail.net/home/main.php?link=csno&csno=0317084044
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/seoul17summit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtrail-daedeok-close-20270417@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:접수 마감: 디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:songdo-bongju-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:인천송도 이봉주마라톤
 DESCRIPTION:https://runsongdo.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ songdo-bongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gijang-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:기장바다마라톤
 DESCRIPTION:https://badarun.co.kr/ko/sub1_1.html\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/gijang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nanum-yongin-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:나눔 레이스 인 용인
 DESCRIPTION:https://nanumrun.or.kr/main.php\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/nanum-yongin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mudeung-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:무등산 더블하트 트레일런
 DESCRIPTION:https://www.cuk-sports.com/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/mudeung/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hanyang-doseong-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:한양도성길 트레일런
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/hanyang-doseong/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-day-20270419@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:보스턴마라톤
 DESCRIPTION:https://www.baa.org/races/boston-marathon/qualify/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://runnerdeul.com/c/boston/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pilgrim222-day-20270423@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:성지순례 222 울트라마라톤
 DESCRIPTION:https://cprun222k.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ pilgrim222/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seocheon-day-20270424@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:서천마라톤
 DESCRIPTION:https://scrun.co.kr/main\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ seocheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:okgye-day-20270424@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:강릉 옥계헌화로 11K 런
 DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/okgye/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:korea50k-day-20270424@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:코리아 50K 동두천
 DESCRIPTION:https://korea50k.imweb.me/racescheduleinfo\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/korea50k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:london-day-20270424@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270426
 SUMMARY:런던마라톤
 DESCRIPTION:https://www.londonmarathonevents.co.uk/ballot\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/london/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bankimoon-day-20270425@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:반기문마라톤
 DESCRIPTION:https://bankimoonmarathon.kr/marathon/code/8044/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://runnerdeul.com/c/bankimoon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-half-day-20270425@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:서울하프마라톤
 DESCRIPTION:https://www.seoulhalfmarathon.com/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/seoul-half/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsan-couple-day-20270425@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:울산커플마라톤
 DESCRIPTION:http://run.ksilbo.co.kr/main.html\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/ulsan-couple/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-tongil-day-20270425@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:통일기원 포항마라톤
 DESCRIPTION:https://www.phrun.co.kr/main\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/pohang-tongil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jangsu-night-open-20270427@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270427
 DTEND;VALUE=DATE:20270428
 SUMMARY:접수 시작: 장수 나이트 트레일
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ jangsu-night/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baegyangsan-close-20270430@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:접수 마감: 백양산 숲길건강달리기
 DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/baegyangsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jirisan-hwadae-close-20270430@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:접수 마감: 지리산 화대종주
 DESCRIPTION:http://koreatrail.net/home/main.php\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/jirisan-hwadae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geumgang-ultra-close-20270430@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270430
 DTEND;VALUE=DATE:20270501
 SUMMARY:접수 마감: 금강울트라마라톤
 DESCRIPTION:https://gultra100k.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ geumgang-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:deogyusan-day-20270502@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:덕유산 육십령 구천동 종주
 DESCRIPTION:http://koreatrail.net\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/deo
+ gyusan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hanbat-ultra-day-20270508@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:대전한밭 울트라마라톤
 DESCRIPTION:http://dhultra.kr/run/9000.asp?T=1\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/hanbat-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dtrail-daedeok-day-20270508@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:muuido-day-20270509@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:무의도 국제트레일런
 DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/muuido/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitgoeul-ultra-close-20270512@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270512
 DTEND;VALUE=DATE:20270513
 SUMMARY:접수 마감: 빛고을 울트라마라톤
 DESCRIPTION:http://gj100k.org/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/bitg
+ oeul-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulsan-runfesta-day-20270516@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:울산 런 페스타
 DESCRIPTION:http://www.ulsanrunfesta.com\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/ulsan-runfesta/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:asan-bongju-day-20270516@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:아산 이봉주 희망나눔 마라톤
 DESCRIPTION:https://sunmoonrun2027.imweb.me/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/asan-bongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:soaam-day-20270516@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:소아암환우돕기 서울시민마라톤
 DESCRIPTION:https://soaam.runningdr.co.kr/main\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/soaam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rose-close-20270516@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:접수 마감: 안양천 장미꽃 마라톤
 DESCRIPTION:http://roserun.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/rose
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:masters-half-close-20270516@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:접수 마감: 마스터즈 하프 마라톤
 DESCRIPTION:http://mastershalf.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ masters-half/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jirisan-hwadae-day-20270516@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:지리산 화대종주
 DESCRIPTION:http://koreatrail.net/home/main.php\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/jirisan-hwadae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:rose-day-20270522@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:안양천 장미꽃 마라톤
 DESCRIPTION:http://roserun.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/rose
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geoje-day-20270522@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:거제100K
 DESCRIPTION:https://geoje100.creatorlink.net/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/geoje/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:geumgang-ultra-day-20270522@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:금강울트라마라톤
 DESCRIPTION:https://gultra100k.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ geumgang-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:oxfam-trailwalker-day-20270522@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:옥스팜 트레일워커
 DESCRIPTION:https://www.oxfamtrailwalker.or.kr/ko/otw2027\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/oxfam-trailwalker/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:capetown-day-20270522@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:케이프타운마라톤
 DESCRIPTION:https://capetownmarathon.com/\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/capetown/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:masters-half-day-20270523@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:마스터즈 하프 마라톤
 DESCRIPTION:http://mastershalf.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ masters-half/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:dawn-river-day-20270523@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:새벽강변 국제마라톤
 DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/dawn-river/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:baegyangsan-day-20270530@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270530
 DTEND;VALUE=DATE:20270531
 SUMMARY:백양산 숲길건강달리기
 DESCRIPTION:http://www.bsama.co.kr/run/1001.asp?T=3&wma=1\n날짜는 바
- 뀔 수 있어요. 공식 안내를 확인하세요.
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/baegyangsan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coolvalley-close-20270531@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270531
 DTEND;VALUE=DATE:20270601
 SUMMARY:접수 마감: 쿨밸리트레일레이스
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ coolvalley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jangsu-fall-close-20270610@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270610
 DTEND;VALUE=DATE:20270611
 SUMMARY:접수 마감: 장수트레일레이스 가을
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ jangsu-fall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bitgoeul-ultra-day-20270612@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270612
 DTEND;VALUE=DATE:20270613
 SUMMARY:빛고을 울트라마라톤
 DESCRIPTION:http://gj100k.org/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/bitg
+ oeul-ultra/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongdeok-day-20270613@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:영덕해변전국마라톤
 DESCRIPTION:http://www.runmp.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/yeon
+ gdeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gyeongpo-open-20270614@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270615
 SUMMARY:접수 시작: 경포마라톤
 DESCRIPTION:http://www.xn--289av7rnxbd06bmrc.com\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/gyeongpo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongnam-9peaks-close-20270630@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270630
 DTEND;VALUE=DATE:20270701
 SUMMARY:접수 마감: 영남알프스 9봉 트레일 레이스
 DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/yeongnam-9peaks/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yisunshin-open-20270701@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 SUMMARY:접수 시작: 이순신트레일런
 DESCRIPTION:http://isunshintrail.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yisunshin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulleung-day-20270718@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:울릉도 국제 트레일러닝
 DESCRIPTION:https://www.osk.run/46\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ ulleung/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:coolvalley-day-20270718@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:쿨밸리트레일레이스
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ coolvalley/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gyeongpo-close-20270721@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270721
 DTEND;VALUE=DATE:20270722
 SUMMARY:접수 마감: 경포마라톤
 DESCRIPTION:http://www.xn--289av7rnxbd06bmrc.com\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/gyeongpo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jirisan-hwadae-close-20270731@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270731
 DTEND;VALUE=DATE:20270801
 SUMMARY:접수 마감: 지리산 화대종주
 DESCRIPTION:http://koreatrail.net/home/main.php\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/jirisan-hwadae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jangsu-night-day-20270814@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:장수 나이트 트레일
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ jangsu-night/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongnam-9peaks-day-20270814@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:영남알프스 9봉 트레일 레이스
 DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/yeongnam-9peaks/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jirisan-hwadae-day-20270815@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270815
 DTEND;VALUE=DATE:20270816
 SUMMARY:지리산 화대종주
 DESCRIPTION:http://koreatrail.net/home/main.php\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/jirisan-hwadae/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sydney-day-20270829@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:시드니마라톤
 DESCRIPTION:https://www.tcssydneymarathon.com/sign-up\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/sydney/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:hokkaido-day-20270829@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270829
 DTEND;VALUE=DATE:20270830
 SUMMARY:홋카이도마라톤
 DESCRIPTION:https://hokkaido-marathon.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/hokkaido/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yisunshin-close-20270831@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270831
 DTEND;VALUE=DATE:20270901
 SUMMARY:접수 마감: 이순신트레일런
 DESCRIPTION:http://isunshintrail.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yisunshin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:jangsu-fall-day-20270925@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:장수트레일레이스 가을
 DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ jangsu-fall/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yisunshin-day-20270926@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:이순신트레일런
 DESCRIPTION:http://isunshintrail.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ yisunshin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-day-20270926@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:베를린마라톤
 DESCRIPTION:https://www.generali-berlin-marathon.com/en/registration/run\
- n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/berlin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seoul-race-day-20271010@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:서울레이스
 DESCRIPTION:https://www.seoul-race.co.kr/58\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/seoul-race/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-day-20271010@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:시카고마라톤
 DESCRIPTION:https://www.chicagomarathon.com/apply/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/chicago/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gyeongpo-day-20271016@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271016
 DTEND;VALUE=DATE:20271017
 SUMMARY:경포마라톤
 DESCRIPTION:http://www.xn--289av7rnxbd06bmrc.com\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/gyeongpo/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yokohama-day-20271031@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:요코하마마라톤
 DESCRIPTION:https://yokohamamarathon.jp/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/yokohama/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:amsterdam-day-20271031@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:암스테르담마라톤
 DESCRIPTION:https://www.tcsamsterdammarathon.nl/en/register\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://runnerdeul.com/c/amsterdam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newyork-day-20271107@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:뉴욕마라톤
 DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyork/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:valencia-day-20271205@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:발렌시아마라톤
 DESCRIPTION:https://www.valenciaciudaddelrunning.com/en/marathon/registra
  tion-info/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
- 세요.
+ 세요.\n정리한 쪽: https://runnerdeul.com/c/valencia/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:honolulu-day-20271212@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:호놀룰루마라톤
 DESCRIPTION:https://www.honolulumarathon.org/get-ready/how-to-enter/\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/honolulu/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

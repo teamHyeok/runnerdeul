@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:김제트레일레이스
 DESCRIPTION:https://srtrail.kr/75\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.
+  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/gim
+ je-trail/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:김제트레일레이스
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:김제트레일레이스

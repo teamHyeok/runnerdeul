@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:반기문마라톤
 BEGIN:VEVENT
+UID:bankimoon-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:반기문마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.27에 접수를 시작했어요.\nhttp
+ s://bankimoonmarathon.kr/marathon/code/8044/\n정리한 쪽: https://run
+ nerdeul.com/c/bankimoon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:반기문마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:bankimoon-day-20270425@running.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:반기문마라톤
 DESCRIPTION:https://bankimoonmarathon.kr/marathon/code/8044/\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://runnerdeul.com/c/bankimoon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:반기문마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:반기문마라톤

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:금산 인삼 웰빙 마라톤
 DESCRIPTION:https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f
- 29\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 29\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:금산 인삼 웰빙 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:금산 인삼 웰빙 마라톤

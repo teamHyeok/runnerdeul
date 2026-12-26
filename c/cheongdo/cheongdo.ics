@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청도반시 전국마라톤
+BEGIN:VEVENT
+UID:cheongdo-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:청도반시 전국마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.1에 접수를 시작했어요.\nhttps
+ ://xn--hq1bo4en6bw9cp5mzkpmgi.kr/main.php\n정리한 쪽: https://runner
+ deul.com/c/cheongdo/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청도반시 전국마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

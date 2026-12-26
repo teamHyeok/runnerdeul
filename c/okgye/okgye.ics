@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270111
 DTEND;VALUE=DATE:20270112
 SUMMARY:접수 시작: 강릉 옥계헌화로 11K 런
 DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/okgye/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270216
 SUMMARY:접수 마감: 강릉 옥계헌화로 11K 런
 DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/okgye/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 강릉 옥계헌화로 11K 런
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 강릉 옥계헌화로 11K 런
@@ -40,8 +47,14 @@ DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:강릉 옥계헌화로 11K 런
 DESCRIPTION:http://www.xn--11k-9o7l940cuub9v9gd5a.com/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/okgye/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:강릉 옥계헌화로 11K 런
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:강릉 옥계헌화로 11K 런

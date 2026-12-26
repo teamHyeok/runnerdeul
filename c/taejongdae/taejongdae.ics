@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:태종대혹서기전국마라톤
+BEGIN:VEVENT
+UID:taejongdae-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:태종대혹서기전국마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2025.4.7에 접수를 시작했어요.\nhttp:
+ //www.bsama.co.kr/index.asp\n정리한 쪽: https://runnerdeul.com/c/tae
+ jongdae/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:태종대혹서기전국마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

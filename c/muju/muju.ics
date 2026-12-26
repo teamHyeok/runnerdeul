@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:무주 반딧불 하프마라톤
 DESCRIPTION:https://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a542
- 27\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 27\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/muju/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:무주 반딧불 하프마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:무주 반딧불 하프마라톤

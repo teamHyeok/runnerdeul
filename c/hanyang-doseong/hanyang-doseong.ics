@@ -10,17 +10,18 @@ DTSTART:20270410T080000Z
 DTEND:20270410T083000Z
 SUMMARY:접수 마감: 한양도성길 트레일런
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/hanyang-doseong/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 한양도성길 트레일런
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 한양도성길 트레일런
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:한양도성길 트레일런
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/hanyang-doseong/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:한양도성길 트레일런
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:한양도성길 트레일런

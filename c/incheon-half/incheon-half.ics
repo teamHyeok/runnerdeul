@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:인천국제하프마라톤
+BEGIN:VEVENT
+UID:incheon-half-look-2027@running.gadeul
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:인천국제하프마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.5에 접수를 시작했어요.\nhttps
+ ://www.incheonmarathon.co.kr/outline.php\n정리한 쪽: https://runnerd
+ eul.com/c/incheon-half/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:인천국제하프마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

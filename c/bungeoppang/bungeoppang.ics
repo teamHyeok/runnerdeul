@@ -10,17 +10,18 @@ DTSTART:20270213T080000Z
 DTEND:20270213T083000Z
 SUMMARY:접수 마감: 대구 붕어빵트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=339\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/bungeoppang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 대구 붕어빵트레일
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 대구 붕어빵트레일
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:대구 붕어빵트레일
 DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=339\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/bungeoppang/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:대구 붕어빵트레일
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:대구 붕어빵트레일

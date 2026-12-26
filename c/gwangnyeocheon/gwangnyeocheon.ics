@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:창원 광려천마라톤
+BEGIN:VEVENT
+UID:gwangnyeocheon-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:창원 광려천마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.1에 접수를 시작했어요.\nhttps
+ ://cwaaf.kr/bbs/board.php?bo_table=rally&wr_id=3\n정리한 쪽: https:/
+ /runnerdeul.com/c/gwangnyeocheon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:창원 광려천마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270401
 SUMMARY:접수 마감: 월드런 마라톤 페스타
 DESCRIPTION:https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d63
- 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/worldrun/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 월드런 마라톤 페스타
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 월드런 마라톤 페스타
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:월드런 마라톤 페스타
 DESCRIPTION:https://mara1080.com/event/3dfc6737-6633-40a0-bffb-0d07c69d63
- 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 8a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/worldrun/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:월드런 마라톤 페스타
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:월드런 마라톤 페스타

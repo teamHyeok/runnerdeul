@@ -5,73 +5,79 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 미국 마라톤 대회
 BEGIN:VEVENT
 UID:newyork-open-20270203@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270203
 DTEND;VALUE=DATE:20270204
 SUMMARY:접수 시작: 뉴욕마라톤
 DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyork/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newyork-close-20270224@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270224
 DTEND;VALUE=DATE:20270225
 SUMMARY:접수 마감: 뉴욕마라톤
 DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyork/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:losangeles-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:LA마라톤
 DESCRIPTION:https://www.mccourtfoundation.org/event/los-angeles-marathon/
  register/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
- 요.
+ 요.\n정리한 쪽: https://runnerdeul.com/c/losangeles/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:boston-day-20270419@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270420
 SUMMARY:보스턴마라톤
 DESCRIPTION:https://www.baa.org/races/boston-marathon/qualify/\n날짜는
-  바뀔 수 있어요. 공식 안내를 확인하세요.
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://runnerdeul.com/c/boston/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:chicago-day-20271010@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:시카고마라톤
 DESCRIPTION:https://www.chicagomarathon.com/apply/\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/chicago/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:newyork-day-20271107@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271107
 DTEND;VALUE=DATE:20271108
 SUMMARY:뉴욕마라톤
 DESCRIPTION:https://www.nyrr.org/tcsnycmarathon\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/newyork/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:honolulu-day-20271212@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20271212
 DTEND;VALUE=DATE:20271213
 SUMMARY:호놀룰루마라톤
 DESCRIPTION:https://www.honolulumarathon.org/get-ready/how-to-enter/\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/honolulu/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

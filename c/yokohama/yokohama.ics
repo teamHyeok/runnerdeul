@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:요코하마마라톤
 BEGIN:VEVENT
+UID:yokohama-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:요코하마마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.4.8에 접수를 시작했어요.\nhttps
+ ://yokohamamarathon.jp/\n정리한 쪽: https://runnerdeul.com/c/yokoham
+ a/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:요코하마마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:yokohama-day-20271031@running.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:요코하마마라톤
 DESCRIPTION:https://yokohamamarathon.jp/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/yokohama/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:요코하마마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:요코하마마라톤

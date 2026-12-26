@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270107
 DTEND;VALUE=DATE:20270108
 SUMMARY:접수 마감: 전마협 새해 맞이 무료 초청 10km 런
 DESCRIPTION:https://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154f
- c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan-free10k/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 전마협 새해 맞이 무료 초청 10km 런
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 전마협 새해 맞이 무료 초청 10km 런
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:전마협 새해 맞이 무료 초청 10km 런
 DESCRIPTION:https://mara1080.com/event/a78b48b3-2703-4fda-bdc7-5598f5154f
- c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ c5\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan-free10k/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전마협 새해 맞이 무료 초청 10km 런
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:전마협 새해 맞이 무료 초청 10km 런

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:영광광풍마라톤
 DESCRIPTION:https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e
- 7a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 7a\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/yeonggwang/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:영광광풍마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:영광광풍마라톤

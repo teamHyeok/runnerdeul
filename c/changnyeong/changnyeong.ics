@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:창녕부곡온천마라톤
 DESCRIPTION:https://cngmarathon.co.kr/ko/\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/changnyeong/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:창녕부곡온천마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:창녕부곡온천마라톤

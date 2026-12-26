@@ -10,7 +10,8 @@ DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:접수 시작: 춘천 3·1절 건강달리기
 DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/chuncheon-samil/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -25,8 +26,14 @@ DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:접수 마감: 춘천 3·1절 건강달리기
 DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/chuncheon-samil/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 춘천 3·1절 건강달리기
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 춘천 3·1절 건강달리기
@@ -40,8 +47,14 @@ DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:춘천 3·1절 건강달리기
 DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/chuncheon-samil/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:춘천 3·1절 건강달리기
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:춘천 3·1절 건강달리기

@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:영남일보 국제 하프마라톤
 BEGIN:VEVENT
+UID:yeongnam-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+SUMMARY:영남일보 하프 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.1.5에 접수를 시작했어요.\nhttp:
+ //ynmarathon.kr/home/main.ubs\n정리한 쪽: https://runnerdeul.com/c/y
+ eongnam/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:영남일보 하프 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:yeongnam-day-20270411@running.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:영남일보 국제 하프마라톤
 DESCRIPTION:http://ynmarathon.kr/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/yeongnam/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:영남일보 국제 하프마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:영남일보 국제 하프마라톤

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:한경 서울마라톤
+BEGIN:VEVENT
+UID:hankyung-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+SUMMARY:한경 서울마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.16에 접수를 시작했어요.\nhttp
+ s://hk-marathon.com/marathon/code/8048/sub01-01.php\n정리한 쪽: http
+ s://runnerdeul.com/c/hankyung/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:한경 서울마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

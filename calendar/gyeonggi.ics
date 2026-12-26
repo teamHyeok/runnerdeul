@@ -5,162 +5,178 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 경기 마라톤 대회
 BEGIN:VEVENT
 UID:urunning-spring-open-20261228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261228
 DTEND;VALUE=DATE:20261229
 SUMMARY:접수 시작: 봄바람 유러닝페스타
 DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/urunning-spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sntr-seongnam-open-20270101@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270101T030000Z
 DTEND:20270101T033000Z
 SUMMARY:접수 시작: 성남 트레일 레이스 SNTR
 DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bucheon-close-20270106@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270106T070000Z
 DTEND:20270106T073000Z
 SUMMARY:접수 마감: 부천국제10km로드레이스
 DESCRIPTION:http://bskrun.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/buch
+ eon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goyang-open-20270114@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270114
 DTEND;VALUE=DATE:20270115
 SUMMARY:접수 시작: 고양특례시 하프마라톤
 DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kiho-close-20270115@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270116
 SUMMARY:접수 마감: 동계훈련마라톤
 DESCRIPTION:https://kihogprun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ kiho/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:kiho-day-20270130@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:동계훈련마라톤
 DESCRIPTION:https://kihogprun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ kiho/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goyang-close-20270219@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:접수 마감: 고양특례시 하프마라톤
 DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:suwon-day-20270228@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:경기수원국제하프마라톤
 DESCRIPTION:http://ggimarathon.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ suwon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:bucheon-day-20270307@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:부천국제10km로드레이스
 DESCRIPTION:http://bskrun.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/buch
+ eon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:icheon-day-20270314@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:이천 도자기 마라톤
 DESCRIPTION:https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa
- 23\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 23\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/icheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:urunning-spring-day-20270327@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:봄바람 유러닝페스타
 DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.
+ 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
+ /c/urunning-spring/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:goyang-day-20270328@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:고양특례시 하프마라톤
 DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.
+ . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
+ om/c/goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nanum-goyang-day-20270404@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:나눔레이스 in 고양
 DESCRIPTION:https://k-player.or.kr/goyang2027\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/nanum-goyang/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:sntr-seongnam-day-20270417@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:성남 트레일 레이스 SNTR
 DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:nanum-yongin-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:나눔 레이스 인 용인
 DESCRIPTION:https://nanumrun.or.kr/main.php\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/nanum-yongin/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:korea50k-day-20270424@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270424
 DTEND;VALUE=DATE:20270425
 SUMMARY:코리아 50K 동두천
 DESCRIPTION:https://korea50k.imweb.me/racescheduleinfo\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/korea50k/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

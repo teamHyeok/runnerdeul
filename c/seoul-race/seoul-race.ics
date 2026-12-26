@@ -4,14 +4,36 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:서울레이스
 BEGIN:VEVENT
+UID:seoul-race-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:서울레이스 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.27에 접수를 시작했어요.\nhttp
+ s://www.seoul-race.co.kr/58\n정리한 쪽: https://runnerdeul.com/c/seo
+ ul-race/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울레이스 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:seoul-race-day-20271010@running.gadeul
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:서울레이스
 DESCRIPTION:https://www.seoul-race.co.kr/58\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/seoul-race/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울레이스
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:서울레이스

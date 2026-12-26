@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:제주감귤마라톤
+BEGIN:VEVENT
+UID:jeju-gamgyul-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270629
+DTEND;VALUE=DATE:20270630
+SUMMARY:제주감귤마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.7.6에 접수를 시작했어요.\nhttps
+ ://marathon.ihalla.com/\n정리한 쪽: https://runnerdeul.com/c/jeju-ga
+ mgyul/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:제주감귤마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

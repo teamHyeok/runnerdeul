@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:청원생명쌀대청호마라톤
+BEGIN:VEVENT
+UID:cheongwon-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270428
+SUMMARY:청원생명쌀대청호마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.5.4에 접수를 시작했어요.\nhttps
+ ://race.cjsports.or.kr/03/\n정리한 쪽: https://runnerdeul.com/c/cheo
+ ngwon/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:청원생명쌀대청호마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

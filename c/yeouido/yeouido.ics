@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270222
 DTEND;VALUE=DATE:20270223
 SUMMARY:접수 마감: 여의도 벚꽃마라톤
 DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42046\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/yeouido/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 여의도 벚꽃마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 여의도 벚꽃마라톤
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:여의도 벚꽃마라톤
 DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42046\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/yeouido/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:여의도 벚꽃마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:여의도 벚꽃마라톤

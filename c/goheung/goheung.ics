@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270213
 DTEND;VALUE=DATE:20270214
 SUMMARY:고흥 누리호 마라톤
 DESCRIPTION:https://mara1080.com/event/c0c0a4a4-eb54-4f93-a0b8-f21d9b2bd1
- 68\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 68\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/goheung/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:고흥 누리호 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:고흥 누리호 마라톤

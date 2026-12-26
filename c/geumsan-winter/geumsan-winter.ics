@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:전마협 새해 동계 마라톤
 DESCRIPTION:https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566
- af\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ af\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/geumsan-winter/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:전마협 새해 동계 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:전마협 새해 동계 마라톤

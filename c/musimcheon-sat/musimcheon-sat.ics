@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 무심천 투데이 마라톤 (토)
 DESCRIPTION:https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff6
- 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-sat/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 무심천 투데이 마라톤 (토)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 무심천 투데이 마라톤 (토)
@@ -25,8 +31,14 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:무심천 투데이 마라톤 (토)
 DESCRIPTION:https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff6
- 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-sat/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:무심천 투데이 마라톤 (토)
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:무심천 투데이 마라톤 (토)

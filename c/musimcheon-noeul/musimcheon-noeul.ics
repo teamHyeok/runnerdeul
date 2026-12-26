@@ -10,17 +10,18 @@ DTSTART:20261229T210000Z
 DTEND:20261229T213000Z
 SUMMARY:접수 마감: 무심천 노을 마라톤
 DESCRIPTION:https://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b025
- 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-noeul/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 무심천 노을 마라톤
-TRIGGER:-P1D
+TRIGGER:-P7D
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 무심천 노을 마라톤
-TRIGGER:-PT30M
+TRIGGER:-P1D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:무심천 노을 마라톤
 DESCRIPTION:https://mara1080.com/event/b8949d3b-ed3e-4cc5-86d1-49f7e1b025
- 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 46\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/musimcheon-noeul/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:무심천 노을 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:무심천 노을 마라톤

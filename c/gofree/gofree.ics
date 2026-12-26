@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:서울신문 고프리런
+BEGIN:VEVENT
+UID:gofree-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:서울신문 고프리런 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.9.1에 접수를 시작했어요.\nhttps
+ ://gofree.seoul.co.kr/guide/mainpoints?gubun=mainpoints\n정리한 쪽: 
+ https://runnerdeul.com/c/gofree/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:서울신문 고프리런 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

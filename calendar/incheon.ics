@@ -5,72 +5,79 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 인천 마라톤 대회
 BEGIN:VEVENT
 UID:incheon-samil-close-20270205@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270205
 DTEND;VALUE=DATE:20270206
 SUMMARY:접수 마감: 3·1절 108주년 기념 마라톤
 DESCRIPTION:https://31day.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/inch
+ eon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:incheon-samil-day-20270301@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 SUMMARY:3·1절 108주년 기념 마라톤
 DESCRIPTION:https://31day.co.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/inch
+ eon-samil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:songdo-bongju-close-20270305@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:접수 마감: 인천송도 이봉주마라톤
 DESCRIPTION:https://runsongdo.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ songdo-bongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:muuido-close-20270409@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART:20270409T090000Z
 DTEND:20270409T093000Z
 SUMMARY:접수 마감: 무의도 국제트레일런
 DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/muuido/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:incheon-k-day-20270411@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:인천 K-마라톤
 DESCRIPTION:https://k-player.or.kr/incheon2027/rules\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/incheon-k/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:songdo-bongju-day-20270418@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:인천송도 이봉주마라톤
 DESCRIPTION:https://runsongdo.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.
+ 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
+ songdo-bongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:muuido-day-20270509@running.gadeul
-DTSTAMP:20261225T000000Z
+DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:무의도 국제트레일런
 DESCRIPTION:https://cafe.naver.com/matrailrun\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/muuido/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

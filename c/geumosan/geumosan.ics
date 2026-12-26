@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:금오산트레일레이스
+BEGIN:VEVENT
+UID:geumosan-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+SUMMARY:금오산트레일레이스 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.6.15에 접수를 시작했어요.\nhttp
+ ://www.roadrun.co.kr/schedule/view.php?no=41601\n정리한 쪽: https://
+ runnerdeul.com/c/geumosan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:금오산트레일레이스 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

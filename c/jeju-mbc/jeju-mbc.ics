@@ -10,7 +10,8 @@ DTSTART:20270111T050000Z
 DTEND:20270111T053000Z
 SUMMARY:접수 시작: 제주MBC 국제평화마라톤
 DESCRIPTION:http://43marathon.jejumbc.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/jeju-mbc/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:제주MBC 국제평화마라톤
 DESCRIPTION:http://43marathon.jejumbc.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/jeju-mbc/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:제주MBC 국제평화마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:제주MBC 국제평화마라톤

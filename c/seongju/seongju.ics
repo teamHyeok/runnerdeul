@@ -10,7 +10,8 @@ DTSTART:20261228T020000Z
 DTEND:20261228T023000Z
 SUMMARY:접수 시작: 성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
+ /
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -30,8 +31,14 @@ DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:접수 마감: 성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
+ /
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:접수 마감: 성주참외전국마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:접수 마감: 성주참외전국마라톤
@@ -45,8 +52,14 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:성주참외전국마라톤
 DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
+ /
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:성주참외전국마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:성주참외전국마라톤

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//gadeul//KO
+CALSCALE:GREGORIAN
+X-WR-CALNAME:손기정평화마라톤
+BEGIN:VEVENT
+UID:sonkeechung-look-2027@running.gadeul
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:손기정평화마라톤 접수 열렸는지 보기
+DESCRIPTION:지난번에는 2026.8.9에 접수를 시작했어요.\nhttp:
+ //sonkeechungrun.com\n정리한 쪽: https://runnerdeul.com/c/sonkeechun
+ g/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:손기정평화마라톤 접수 열렸는지 보기
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,8 +10,14 @@ DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:이천 도자기 마라톤
 DESCRIPTION:https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa
- 23\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.
+ 23\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/icheon/
 TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:이천 도자기 마라톤
+TRIGGER:-P6DT15H
+END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:이천 도자기 마라톤
