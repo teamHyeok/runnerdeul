@@ -46,9 +46,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:고양특례시 하프마라톤
-DESCRIPTION:https://runable.me/comp/22208\n날짜는 바뀔 수 있어요
- . 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.c
- om/c/goyang/
+DESCRIPTION:고양종합운동장\nhttps://runable.me/comp/22208\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/goyang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

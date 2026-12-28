@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:도쿄마라톤
-DESCRIPTION:https://www.marathon.tokyo/en/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
- l.com/c/tokyo/
+DESCRIPTION:도쿄\nhttps://www.marathon.tokyo/en/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/tokyo/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

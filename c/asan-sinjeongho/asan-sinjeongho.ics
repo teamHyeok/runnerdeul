@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:아산신정호 트레일런
-DESCRIPTION:https://astrail.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/asan
- -sinjeongho/
+DESCRIPTION:아산 신정호\nhttps://astrail.kr/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/asan-sinjeongho/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

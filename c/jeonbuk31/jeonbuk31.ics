@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:전북 3.1절 마라톤
-DESCRIPTION:https://jbrun31.com/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/jeon
- buk31/
+DESCRIPTION:전주월드컵경기장\nhttps://jbrun31.com/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/jeonbuk31/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:철원 똥바람 알통구보대회
-DESCRIPTION:https://winterrun.co.kr/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- cheorwon-ttongbaram/
+DESCRIPTION:철원 승일공원\nhttps://winterrun.co.kr/\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/cheorwon-ttongbaram/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

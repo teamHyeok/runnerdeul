@@ -25,9 +25,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:봄바람 유러닝페스타
-DESCRIPTION:https://urfesta.com/2027/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
- /c/urunning-spring/
+DESCRIPTION:남양주 도농체육공원\nhttps://urfesta.com/2027/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/urunning-spring/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

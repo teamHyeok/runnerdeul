@@ -9,9 +9,10 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:평창 대관령 알몸마라톤
-DESCRIPTION:https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437c
- f8\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://runnerdeul.com/c/daegwallyeong-naked/
+DESCRIPTION:평창 대관령\nhttps://mara1080.com/event/d243ad5f-f193-4e
+ 72-9c7e-c46969437cf8\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/daegwallyeong-
+ naked/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

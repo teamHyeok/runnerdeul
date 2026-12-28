@@ -29,8 +29,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:김대중 평화 마라톤
-DESCRIPTION:http://kdjrun.kr/\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/kdj/
+DESCRIPTION:뚝섬한강공원\nhttp://kdjrun.kr/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/kdj/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

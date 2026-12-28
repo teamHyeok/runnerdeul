@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:암스테르담마라톤
-DESCRIPTION:https://www.tcsamsterdammarathon.nl/en/register\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://runnerdeul.com/c/amsterdam/
+DESCRIPTION:암스테르담\nhttps://www.tcsamsterdammarathon.nl/en/regis
+ ter\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/amsterdam/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

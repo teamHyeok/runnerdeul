@@ -30,9 +30,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:무심천 투데이 마라톤 (토)
-DESCRIPTION:https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff6
- 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://runnerdeul.com/c/musimcheon-sat/
+DESCRIPTION:청주 무심천\nhttps://mara1080.com/event/3a1225a6-b473-4f
+ b7-8f26-cda304cff617\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/musimcheon-sat
+ /
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

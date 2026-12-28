@@ -51,9 +51,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
 SUMMARY:새벽강변 국제마라톤
-DESCRIPTION:https://amarunsb.com/main\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
- /c/dawn-river/
+DESCRIPTION:여의도 물빛광장\nhttps://amarunsb.com/main\n날짜는 
+ 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
+ https://runnerdeul.com/c/dawn-river/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

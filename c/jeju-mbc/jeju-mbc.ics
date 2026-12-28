@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:제주MBC 국제평화마라톤
-DESCRIPTION:http://43marathon.jejumbc.com/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
- l.com/c/jeju-mbc/
+DESCRIPTION:한림종합운동장\nhttp://43marathon.jejumbc.com/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/jeju-mbc/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

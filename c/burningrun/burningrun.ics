@@ -51,9 +51,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
 SUMMARY:버닝런
-DESCRIPTION:http://www.burningrun.co.kr\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
- /c/burningrun/
+DESCRIPTION:여의도 한강공원\nhttp://www.burningrun.co.kr\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/burningrun/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:영주소백산마라톤
-DESCRIPTION:https://www.sobaekmarathon.go.kr/yeongju/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /runnerdeul.com/c/yeongju/
+DESCRIPTION:영주시민운동장\nhttps://www.sobaekmarathon.go.kr/yeong
+ ju/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/yeongju/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:반반 강진 러닝페스타
-DESCRIPTION:https://2027banbanrun.gangjinsports.co.kr/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /runnerdeul.com/c/gangjin-banban/
+DESCRIPTION:강진만생태공원\nhttps://2027banbanrun.gangjinsports.co
+ .kr/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\
+ n정리한 쪽: https://runnerdeul.com/c/gangjin-banban/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:스노우 트레일 런 태백
-DESCRIPTION:http://snowtrail.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/snow
- trail/
+DESCRIPTION:태백 고원체육관\nhttp://snowtrail.kr\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //runnerdeul.com/c/snowtrail/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

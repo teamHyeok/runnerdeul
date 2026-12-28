@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:춘천소양강마라톤
-DESCRIPTION:https://ccpmarathon.kr/spring/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
- l.com/c/soyanggang/
+DESCRIPTION:춘천 소양강댐\nhttps://ccpmarathon.kr/spring/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/soyanggang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

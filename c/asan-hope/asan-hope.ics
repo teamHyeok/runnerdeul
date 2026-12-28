@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:아산 희망나눔 마라톤
-DESCRIPTION:https://asanhope2027.imweb.me/\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
- l.com/c/asan-hope/
+DESCRIPTION:아산 은행나무길\nhttps://asanhope2027.imweb.me/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/asan-hope/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

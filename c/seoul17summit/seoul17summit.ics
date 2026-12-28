@@ -30,9 +30,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 SUMMARY:서울 울트라 트레일 17 서밋
-DESCRIPTION:http://koreatrail.net/home/main.php?link=csno&csno=0317084044
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://runnerdeul.com/c/seoul17summit/
+DESCRIPTION:수서역 6번 출구\nhttp://koreatrail.net/home/main.php?li
+ nk=csno&csno=0317084044\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seoul17sum
+ mit/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:성남 트레일 레이스 SNTR
-DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
- -seongnam/
+DESCRIPTION:탄천 오리공원\nhttps://ktra.kr/83\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/sntr-seongnam/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

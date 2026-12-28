@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:안양천 새봄맞이 마라톤
-DESCRIPTION:http://new-spring.kr/\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/new
- spring/
+DESCRIPTION:신정교 하부\nhttp://new-spring.kr/\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/newspring/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

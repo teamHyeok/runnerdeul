@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:코리아 오픈 레이스
-DESCRIPTION:https://www.koreaopenrace.com/diorun/index.html\n날짜는 
- 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: 
- https://runnerdeul.com/c/koreaopen/
+DESCRIPTION:뚝섬한강공원\nhttps://www.koreaopenrace.com/diorun/inde
+ x.html\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요
+ .\n정리한 쪽: https://runnerdeul.com/c/koreaopen/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

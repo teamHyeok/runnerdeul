@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:통일기원 포항마라톤
-DESCRIPTION:https://www.phrun.co.kr/main\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
- m/c/pohang-tongil/
+DESCRIPTION:포항종합운동장\nhttps://www.phrun.co.kr/main\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/pohang-tongil/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

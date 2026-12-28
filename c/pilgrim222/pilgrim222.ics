@@ -46,9 +46,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:성지순례 222 울트라마라톤
-DESCRIPTION:https://cprun222k.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- pilgrim222/
+DESCRIPTION:명동성당\nhttps://cprun222k.com/\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/pilgrim222/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

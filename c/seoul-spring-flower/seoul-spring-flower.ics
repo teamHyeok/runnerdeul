@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:서울봄꽃레이스
-DESCRIPTION:http://www.xn--js0b99nl8d01ed7b48jylb.kr/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /runnerdeul.com/c/seoul-spring-flower/
+DESCRIPTION:신정교 하부\nhttp://www.xn--js0b99nl8d01ed7b48jylb.kr/\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/seoul-spring-flower/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -9,9 +9,10 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:전마협 새해 동계 마라톤
-DESCRIPTION:https://mara1080.com/event/2c881231-b5dd-4ae8-a587-c02d539566
- af\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://runnerdeul.com/c/geumsan-winter/
+DESCRIPTION:금산 엑스포광장\nhttps://mara1080.com/event/2c881231-b
+ 5dd-4ae8-a587-c02d539566af\n날짜는 바뀔 수 있어요. 공식 안
+ 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/geumsan
+ -winter/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

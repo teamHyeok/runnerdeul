@@ -46,9 +46,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270926
 DTEND;VALUE=DATE:20270927
 SUMMARY:이순신트레일런
-DESCRIPTION:http://isunshintrail.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- yisunshin/
+DESCRIPTION:아산 신정호\nhttp://isunshintrail.com\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/yisunshin/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

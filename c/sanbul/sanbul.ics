@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:산불조심한국 서울마라톤
-DESCRIPTION:http://www.nobulrun.com/\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- sanbul/
+DESCRIPTION:수서 광평교\nhttp://www.nobulrun.com/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/sanbul/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

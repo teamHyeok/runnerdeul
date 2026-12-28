@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:홍콩마라톤
-DESCRIPTION:https://www.hkmarathon.com/race-information\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
- //runnerdeul.com/c/hongkong/
+DESCRIPTION:침사추이\nhttps://www.hkmarathon.com/race-information\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/hongkong/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

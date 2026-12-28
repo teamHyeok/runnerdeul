@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:기장바다마라톤
-DESCRIPTION:https://badarun.co.kr/ko/sub1_1.html\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
- nerdeul.com/c/gijang/
+DESCRIPTION:부산 오시리아\nhttps://badarun.co.kr/ko/sub1_1.html\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/gijang/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

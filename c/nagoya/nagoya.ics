@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:나고야 위민스 마라톤
-DESCRIPTION:https://womens-marathon.nagoya/en/entry/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /runnerdeul.com/c/nagoya/
+DESCRIPTION:나고야\nhttps://womens-marathon.nagoya/en/entry/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/nagoya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

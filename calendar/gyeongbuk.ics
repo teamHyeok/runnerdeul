@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 경북 마라톤 대회
 BEGIN:VEVENT
 UID:seongju-open-20261228@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20261228T020000Z
 DTEND:20261228T023000Z
 SUMMARY:접수 시작: 성주참외전국마라톤
@@ -16,7 +16,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seongju-close-20261230@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 SUMMARY:접수 마감: 성주참외전국마라톤
@@ -27,7 +27,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongju-close-20261231@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:접수 마감: 영주소백산마라톤
@@ -38,7 +38,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongdeok-open-20270101@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:접수 시작: 영덕해변전국마라톤
@@ -49,7 +49,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-steel-open-20270104@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270105
 SUMMARY:접수 시작: 포항철강마라톤
@@ -60,7 +60,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-steel-close-20270131@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270201
 SUMMARY:접수 마감: 포항철강마라톤
@@ -71,40 +71,40 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:gumi-day-20270307@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:구미 박정희 마라톤
-DESCRIPTION:https://gumipchmarathon.kr/\n날짜는 바뀔 수 있어요. 
- 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com
- /c/gumi/
+DESCRIPTION:구미시민운동장\nhttps://gumipchmarathon.kr/\n날짜는
+  바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽:
+  https://runnerdeul.com/c/gumi/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:seongju-day-20270314@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:성주참외전국마라톤
-DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
- /
+DESCRIPTION:성주별고을운동장\nhttp://sjmelon.kr\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //runnerdeul.com/c/seongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-steel-day-20270320@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:포항철강마라톤
-DESCRIPTION:http://phsteelrun.com/home/main.ubs\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
- deul.com/c/pohang-steel/
+DESCRIPTION:포항 송도해변\nhttp://phsteelrun.com/home/main.ubs\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/pohang-steel/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongdeok-close-20270325@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART:20270325T070000Z
 DTEND:20270325T073000Z
 SUMMARY:접수 마감: 영덕해변전국마라톤
@@ -114,47 +114,58 @@ DESCRIPTION:http://www.runmp.kr\n날짜는 바뀔 수 있어요. 공식
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:gyeongju-cherry-day-20270403@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:경주벚꽃마라톤
+DESCRIPTION:https://www.cherrymarathon.co.kr/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/gyeongju-cherry/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:yeongju-day-20270404@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:영주소백산마라톤
-DESCRIPTION:https://www.sobaekmarathon.go.kr/yeongju/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /runnerdeul.com/c/yeongju/
+DESCRIPTION:영주시민운동장\nhttps://www.sobaekmarathon.go.kr/yeong
+ ju/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/yeongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:pohang-tongil-day-20270425@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
 SUMMARY:통일기원 포항마라톤
-DESCRIPTION:https://www.phrun.co.kr/main\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
- m/c/pohang-tongil/
+DESCRIPTION:포항종합운동장\nhttps://www.phrun.co.kr/main\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/pohang-tongil/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:yeongdeok-day-20270613@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270613
 DTEND;VALUE=DATE:20270614
 SUMMARY:영덕해변전국마라톤
-DESCRIPTION:http://www.runmp.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/yeon
- gdeok/
+DESCRIPTION:고래불해수욕장\nhttp://www.runmp.kr\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/yeongdeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ulleung-day-20270718@running.gadeul
-DTSTAMP:20261226T000000Z
+DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270718
 DTEND;VALUE=DATE:20270719
 SUMMARY:울릉도 국제 트레일러닝
-DESCRIPTION:https://www.osk.run/46\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- ulleung/
+DESCRIPTION:울릉도\nhttps://www.osk.run/46\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/ulleung/
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

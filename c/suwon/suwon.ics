@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:경기수원국제하프마라톤
-DESCRIPTION:http://ggimarathon.com\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- suwon/
+DESCRIPTION:수원종합운동장\nhttp://ggimarathon.com\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/suwon/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

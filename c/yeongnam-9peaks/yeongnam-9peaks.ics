@@ -46,9 +46,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
 SUMMARY:영남알프스 9봉 트레일 레이스
-DESCRIPTION:https://jyd.creatorlink.net/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
- m/c/yeongnam-9peaks/
+DESCRIPTION:울주 등억알프스\nhttps://jyd.creatorlink.net/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/yeongnam-9peaks/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

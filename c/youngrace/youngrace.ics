@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:청춘레이스
-DESCRIPTION:http://youngrace.kr/\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/youn
- grace/
+DESCRIPTION:우이천\nhttp://youngrace.kr/\n날짜는 바뀔 수 있어
+ 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
+ l.com/c/youngrace/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -30,9 +30,10 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:한양도성길 트레일런
-DESCRIPTION:http://www.mtrailrun.kr/run/1000.asp?T=3&wgu=1&wma=343\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
- 한 쪽: https://runnerdeul.com/c/hanyang-doseong/
+DESCRIPTION:낙산공원 중앙광장\nhttp://www.mtrailrun.kr/run/1000.a
+ sp?T=3&wgu=1&wma=343\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/hanyang-doseon
+ g/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

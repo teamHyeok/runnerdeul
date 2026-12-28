@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:덕유산 육십령 구천동 종주
-DESCRIPTION:http://koreatrail.net\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/deo
- gyusan/
+DESCRIPTION:육십령휴게소\nhttp://koreatrail.net\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/deogyusan/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

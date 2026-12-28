@@ -25,9 +25,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271031
 DTEND;VALUE=DATE:20271101
 SUMMARY:요코하마마라톤
-DESCRIPTION:https://yokohamamarathon.jp/\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
- m/c/yokohama/
+DESCRIPTION:요코하마\nhttps://yokohamamarathon.jp/\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/yokohama/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

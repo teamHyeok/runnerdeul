@@ -25,9 +25,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271010
 DTEND;VALUE=DATE:20271011
 SUMMARY:서울레이스
-DESCRIPTION:https://www.seoul-race.co.kr/58\n날짜는 바뀔 수 있어
- 요. 공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeu
- l.com/c/seoul-race/
+DESCRIPTION:서울광장\nhttps://www.seoul-race.co.kr/58\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/seoul-race/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -51,9 +51,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:청남대 울트라마라톤
-DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
- nnerdeul.com/c/cheongnamdae/
+DESCRIPTION:청주 청남대\nhttps://cndu.kr/page/cndu/guideline.php\n
+ 날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/cheongnamdae/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

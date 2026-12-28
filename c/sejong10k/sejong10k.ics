@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270227
 DTEND;VALUE=DATE:20270228
 SUMMARY:런텐 세종 전국 10K
-DESCRIPTION:http://runten.co.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sejo
- ng10k/
+DESCRIPTION:세종 금강\nhttp://runten.co.kr\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/sejong10k/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

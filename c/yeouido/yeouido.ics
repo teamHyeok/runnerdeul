@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:여의도 벚꽃마라톤
-DESCRIPTION:http://www.roadrun.co.kr/schedule/view.php?no=42046\n날짜
- 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
- 쪽: https://runnerdeul.com/c/yeouido/
+DESCRIPTION:신정교 하부\nhttp://www.roadrun.co.kr/schedule/view.php?
+ no=42046\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
+ 요.\n정리한 쪽: https://runnerdeul.com/c/yeouido/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

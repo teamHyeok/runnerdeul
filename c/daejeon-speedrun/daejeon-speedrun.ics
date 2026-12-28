@@ -9,9 +9,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:대전트레일 스피드런
-DESCRIPTION:https://srtrail.kr/28\n날짜는 바뀔 수 있어요. 공식
-  안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/dae
- jeon-speedrun/
+DESCRIPTION:장동 만남공원\nhttps://srtrail.kr/28\n날짜는 바뀔 
+ 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
+ /runnerdeul.com/c/daejeon-speedrun/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

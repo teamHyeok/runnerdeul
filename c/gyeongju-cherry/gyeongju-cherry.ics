@@ -4,19 +4,24 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:경주벚꽃마라톤
 BEGIN:VEVENT
-UID:gyeongju-cherry-look-2026@running.gadeul
-DTSTAMP:20261224T000000Z
-DTSTART;VALUE=DATE:20261227
-DTEND;VALUE=DATE:20261228
-SUMMARY:경주벚꽃마라톤 접수 열렸는지 보기
-DESCRIPTION:지난번에는 2025.12.29에 접수를 시작했어요.\nhtt
- p://www.cherrymarathon.co.kr\n정리한 쪽: https://runnerdeul.com/c/gy
- eongju-cherry/
+UID:gyeongju-cherry-day-20270403@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:경주벚꽃마라톤
+DESCRIPTION:https://www.cherrymarathon.co.kr/\n날짜는 바뀔 수 있
+ 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
+ deul.com/c/gyeongju-cherry/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:경주벚꽃마라톤 접수 열렸는지 보기
-TRIGGER:PT9H
+DESCRIPTION:경주벚꽃마라톤
+TRIGGER:-P6DT15H
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:경주벚꽃마라톤
+TRIGGER:-PT14H
 END:VALARM
 END:VEVENT
 END:VCALENDAR

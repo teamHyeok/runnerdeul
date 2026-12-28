@@ -46,9 +46,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270925
 DTEND;VALUE=DATE:20270926
 SUMMARY:장수트레일레이스 가을
-DESCRIPTION:https://rocknrun.kr/JTR\n날짜는 바뀔 수 있어요. 공
- 식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/
- jangsu-fall/
+DESCRIPTION:장수종합경기장\nhttps://rocknrun.kr/JTR\n날짜는 바
+ 뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
+ ps://runnerdeul.com/c/jangsu-fall/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

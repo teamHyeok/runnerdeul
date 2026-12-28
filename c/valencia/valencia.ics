@@ -9,9 +9,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
 SUMMARY:발렌시아마라톤
-DESCRIPTION:https://www.valenciaciudaddelrunning.com/en/marathon/registra
- tion-info/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하
- 세요.\n정리한 쪽: https://runnerdeul.com/c/valencia/
+DESCRIPTION:발렌시아\nhttps://www.valenciaciudaddelrunning.com/en/mar
+ athon/registration-info/\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/valencia/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

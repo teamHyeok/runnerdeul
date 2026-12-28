@@ -30,9 +30,9 @@ DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:오키나와마라톤
-DESCRIPTION:https://okinawa-marathon.com/entry/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
- deul.com/c/okinawa/
+DESCRIPTION:오키나와 중부\nhttps://okinawa-marathon.com/entry/\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/okinawa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

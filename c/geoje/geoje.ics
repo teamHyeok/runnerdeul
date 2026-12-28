@@ -30,9 +30,9 @@ DTSTAMP:20261225T000000Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:거제100K
-DESCRIPTION:https://geoje100.creatorlink.net/\n날짜는 바뀔 수 있
- 어요. 공식 안내를 확인하세요.\n정리한 쪽: https://runner
- deul.com/c/geoje/
+DESCRIPTION:거제 동부면\nhttps://geoje100.creatorlink.net/\n날짜
+ 는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
+ 쪽: https://runnerdeul.com/c/geoje/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
