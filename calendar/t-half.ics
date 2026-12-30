@@ -4,28 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 하프마라톤 대회 일정
 BEGIN:VEVENT
-UID:seongju-close-20261230@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261230
-DTEND;VALUE=DATE:20261231
-SUMMARY:접수 마감: 성주참외전국마라톤
-DESCRIPTION:http://sjmelon.kr\n날짜는 바뀔 수 있어요. 공식 안
- 내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/seongju
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:buan-open-20261230@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART:20261229T151000Z
-DTEND:20261229T154000Z
-SUMMARY:접수 시작: 부안해변마라톤
-DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
- nerdeul.com/c/buan/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:yeongju-close-20261231@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20261231
@@ -468,6 +446,17 @@ DESCRIPTION:http://new-spring.kr/\n날짜는 바뀔 수 있어요. 공식
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:buan-close-20270228@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART:20270228T090000Z
+DTEND:20270228T093000Z
+SUMMARY:접수 마감: 부안해변마라톤
+DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
+ 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
+ nerdeul.com/c/buan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:seocheon-close-20270228@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART:20270228T070000Z
@@ -487,17 +476,6 @@ SUMMARY:경기수원국제하프마라톤
 DESCRIPTION:수원종합운동장\nhttp://ggimarathon.com\n날짜는 바
  뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
  ps://runnerdeul.com/c/suwon/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:buan-close-20270228@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART:20270228T090000Z
-DTEND:20270228T093000Z
-SUMMARY:접수 마감: 부안해변마라톤
-DESCRIPTION:http://buan.myrunup.kr/home/main.ubs\n날짜는 바뀔 수 
- 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://run
- nerdeul.com/c/buan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -657,17 +635,6 @@ DESCRIPTION:창녕스포츠파크\nhttps://cngmarathon.co.kr/ko/\n날짜
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:seongju-day-20270314@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270314
-DTEND;VALUE=DATE:20270315
-SUMMARY:성주참외전국마라톤
-DESCRIPTION:성주별고을운동장\nhttp://sjmelon.kr\n날짜는 바뀔
-  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
- //runnerdeul.com/c/seongju/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:youngrace-day-20270314@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270314
@@ -687,6 +654,17 @@ SUMMARY:이천 도자기 마라톤
 DESCRIPTION:이천종합운동장\nhttps://mara1080.com/event/2b3a03c4-4f
  c6-4d34-8a33-2449fafcaa23\n날짜는 바뀔 수 있어요. 공식 안내
  를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/icheon/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seongju-day-20270314@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:성주참외전국마라톤
+DESCRIPTION:성주별고을운동장\nhttp://sjmelon.kr\n날짜는 바뀔
+  수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:
+ //runnerdeul.com/c/seongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -900,6 +878,17 @@ DESCRIPTION:목동 안양천\nhttps://ycrun.com/main\n날짜는 바뀔
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:buan-day-20270411@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:부안해변마라톤
+DESCRIPTION:변산해수욕장\nhttp://buan.myrunup.kr/home/main.ubs\n날
+ 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
+ 한 쪽: https://runnerdeul.com/c/buan/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:anyangcheon-cherry-day-20270411@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270411
@@ -919,17 +908,6 @@ SUMMARY:울산 고래마라톤
 DESCRIPTION:태화강 둔치\nhttp://www.roadrun.co.kr/schedule/view.php?
  no=42041\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세
  요.\n정리한 쪽: https://runnerdeul.com/c/gorae/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:buan-day-20270411@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270411
-DTEND;VALUE=DATE:20270412
-SUMMARY:부안해변마라톤
-DESCRIPTION:변산해수욕장\nhttp://buan.myrunup.kr/home/main.ubs\n날
- 짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리
- 한 쪽: https://runnerdeul.com/c/buan/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
