@@ -4,39 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 10km 마라톤 대회 일정
 BEGIN:VEVENT
-UID:yeongju-close-20261231@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:접수 마감: 영주소백산마라톤
-DESCRIPTION:https://www.sobaekmarathon.go.kr/yeongju/\n날짜는 바뀔 
- 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: https:/
- /runnerdeul.com/c/yeongju/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:musimcheon-close-20261231@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:접수 마감: 청주 무심천 마라톤
-DESCRIPTION:https://mara1080.com/event/b1aef378-cf4a-43b9-b2fd-a2d1ae33bc
- 15\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://runnerdeul.com/c/musimcheon/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:musimcheon-sat-close-20261231@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:접수 마감: 무심천 투데이 마라톤 (토)
-DESCRIPTION:https://mara1080.com/event/3a1225a6-b473-4fb7-8f26-cda304cff6
- 17\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://runnerdeul.com/c/musimcheon-sat/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:newyear-day-20270101@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
@@ -502,18 +469,6 @@ DESCRIPTION:https://www.kw-marathon.com/theme/krf/content/samil/01_02.php
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:musimcheon-sat-day-20270220@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270220
-DTEND;VALUE=DATE:20270221
-SUMMARY:무심천 투데이 마라톤 (토)
-DESCRIPTION:청주 무심천\nhttps://mara1080.com/event/3a1225a6-b473-4f
- b7-8f26-cda304cff617\n날짜는 바뀔 수 있어요. 공식 안내를 
- 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/musimcheon-sat
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:romantic-day-20270220@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270220
@@ -548,14 +503,15 @@ DESCRIPTION:청주 무심천\nhttps://mara1080.com/event/b8949d3b-ed3e-4c
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:musimcheon-day-20270221@running.gadeul
+UID:musimcheon-sat-day-20270220@running.gadeul
 DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270221
-DTEND;VALUE=DATE:20270222
-SUMMARY:청주 무심천 마라톤
-DESCRIPTION:청주 무심천\nhttps://mara1080.com/event/b1aef378-cf4a-43
- b9-b2fd-a2d1ae33bc15\n날짜는 바뀔 수 있어요. 공식 안내를 
- 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/musimcheon/
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:무심천 투데이 마라톤 (토)
+DESCRIPTION:청주 무심천\nhttps://mara1080.com/event/3a1225a6-b473-4f
+ b7-8f26-cda304cff617\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/musimcheon-sat
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -567,6 +523,17 @@ SUMMARY:고구려마라톤
 DESCRIPTION:성북구 우이천\nhttps://runable.me/competition\n날짜
  는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
  쪽: https://runnerdeul.com/c/goguryeo/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:musimcheon-day-20270221@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:청주 무심천 마라톤
+DESCRIPTION:청주 무심천\nhttps://mara1080.com/event/b1aef378-cf4a-43
+ b9-b2fd-a2d1ae33bc15\n날짜는 바뀔 수 있어요. 공식 안내를 
+ 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/musimcheon/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1122,18 +1089,6 @@ DESCRIPTION:남양주 도농체육공원\nhttps://urfesta.com/2027/\n날
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:yeonggwang-day-20270328@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270328
-DTEND;VALUE=DATE:20270329
-SUMMARY:영광광풍마라톤
-DESCRIPTION:영광 스포티움\nhttps://mara1080.com/event/92394e8e-a27c
- -4c3a-b286-7233340a9e7a\n날짜는 바뀔 수 있어요. 공식 안내
- 를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/yeonggwang
- /
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:jeju-mbc-day-20270328@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270328
@@ -1164,6 +1119,18 @@ SUMMARY:3.15마라톤
 DESCRIPTION:창원 마산\nhttp://www.masanmarathon.or.kr/\n날짜는 바
  뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 쪽: htt
  ps://runnerdeul.com/c/masan315/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeonggwang-day-20270328@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:영광광풍마라톤
+DESCRIPTION:영광 스포티움\nhttps://mara1080.com/event/92394e8e-a27c
+ -4c3a-b286-7233340a9e7a\n날짜는 바뀔 수 있어요. 공식 안내
+ 를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/yeonggwang
+ /
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -1211,17 +1178,6 @@ DESCRIPTION:https://www.cherrymarathon.co.kr/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:yeongju-day-20270404@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270404
-DTEND;VALUE=DATE:20270405
-SUMMARY:영주소백산마라톤
-DESCRIPTION:영주시민운동장\nhttps://www.sobaekmarathon.go.kr/yeong
- ju/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
- 정리한 쪽: https://runnerdeul.com/c/yeongju/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:seoul-spring-flower-day-20270404@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270404
@@ -1252,6 +1208,17 @@ SUMMARY:국립창원대 벚꽃 마라톤
 DESCRIPTION:국립창원대\nhttps://run.cwnu.ac.kr/site/cwnurun\n날짜
  는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정리한 
  쪽: https://runnerdeul.com/c/changwon-univ/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yeongju-day-20270404@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:영주소백산마라톤
+DESCRIPTION:영주시민운동장\nhttps://www.sobaekmarathon.go.kr/yeong
+ ju/\n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n
+ 정리한 쪽: https://runnerdeul.com/c/yeongju/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

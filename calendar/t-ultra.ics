@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 울트라 마라톤 대회 일정
 BEGIN:VEVENT
-UID:sntr-seongnam-open-20270101@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART:20270101T030000Z
-DTEND:20270101T033000Z
-SUMMARY:접수 시작: 성남 트레일 레이스 SNTR
-DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
- -seongnam/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cheongnamdae-open-20270101@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART:20261231T150000Z
@@ -23,6 +12,17 @@ SUMMARY:접수 시작: 청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
   있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
  nnerdeul.com/c/cheongnamdae/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dtrail-daedeok-open-20270101@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:접수 시작: 디트레일 스프링 인 대덕
+DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
+  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
+ m/c/dtrail-daedeok/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -37,14 +37,14 @@ DESCRIPTION:http://gj100k.org/\n날짜는 바뀔 수 있어요. 공식
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:dtrail-daedeok-open-20270101@running.gadeul
+UID:sntr-seongnam-open-20270101@running.gadeul
 DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
-SUMMARY:접수 시작: 디트레일 스프링 인 대덕
-DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
-  공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
- m/c/dtrail-daedeok/
+DTSTART:20270101T030000Z
+DTEND:20270101T033000Z
+SUMMARY:접수 시작: 성남 트레일 레이스 SNTR
+DESCRIPTION:https://ktra.kr/83\n날짜는 바뀔 수 있어요. 공식 
+ 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/sntr
+ -seongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -70,17 +70,6 @@ DESCRIPTION:https://geoje100.creatorlink.net/\n날짜는 바뀔 수 있
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:seoul17summit-close-20270228@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270228
-DTEND;VALUE=DATE:20270301
-SUMMARY:접수 마감: 서울 울트라 트레일 17 서밋
-DESCRIPTION:http://koreatrail.net/home/main.php?link=csno&csno=0317084044
- \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
- 리한 쪽: https://runnerdeul.com/c/seoul17summit/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:cheongnamdae-close-20270228@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART:20270228T035900Z
@@ -89,6 +78,17 @@ SUMMARY:접수 마감: 청남대 울트라마라톤
 DESCRIPTION:https://cndu.kr/page/cndu/guideline.php\n날짜는 바뀔 수
   있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
  nnerdeul.com/c/cheongnamdae/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:seoul17summit-close-20270228@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:접수 마감: 서울 울트라 트레일 17 서밋
+DESCRIPTION:http://koreatrail.net/home/main.php?link=csno&csno=0317084044
+ \n날짜는 바뀔 수 있어요. 공식 안내를 확인하세요.\n정
+ 리한 쪽: https://runnerdeul.com/c/seoul17summit/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
@@ -203,17 +203,6 @@ DESCRIPTION:아산 신정호\nhttps://astrail.kr/\n날짜는 바뀔 수
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:sntr-seongnam-day-20270417@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20270417
-DTEND;VALUE=DATE:20270418
-SUMMARY:성남 트레일 레이스 SNTR
-DESCRIPTION:탄천 오리공원\nhttps://ktra.kr/83\n날짜는 바뀔 수
-  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
- nnerdeul.com/c/sntr-seongnam/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:dtrail-daedeok-close-20270417@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270417
@@ -222,6 +211,17 @@ SUMMARY:접수 마감: 디트레일 스프링 인 대덕
 DESCRIPTION:https://dtrail.co.kr/daedeok\n날짜는 바뀔 수 있어요.
   공식 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.co
  m/c/dtrail-daedeok/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sntr-seongnam-day-20270417@running.gadeul
+DTSTAMP:20261228T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:성남 트레일 레이스 SNTR
+DESCRIPTION:탄천 오리공원\nhttps://ktra.kr/83\n날짜는 바뀔 수
+  있어요. 공식 안내를 확인하세요.\n정리한 쪽: https://ru
+ nnerdeul.com/c/sntr-seongnam/
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

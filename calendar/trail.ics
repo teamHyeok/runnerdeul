@@ -4,17 +4,6 @@ PRODID:-//gadeul//KO
 CALSCALE:GREGORIAN
 X-WR-CALNAME:러너들 트레일
 BEGIN:VEVENT
-UID:snowtrail-close-20261231@running.gadeul
-DTSTAMP:20261228T000000Z
-DTSTART;VALUE=DATE:20261231
-DTEND;VALUE=DATE:20270101
-SUMMARY:접수 마감: 스노우 트레일 런 태백
-DESCRIPTION:http://snowtrail.kr\n날짜는 바뀔 수 있어요. 공식 
- 안내를 확인하세요.\n정리한 쪽: https://runnerdeul.com/c/snow
- trail/
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:baegyangsan-open-20270101@running.gadeul
 DTSTAMP:20261228T000000Z
 DTSTART;VALUE=DATE:20270101
